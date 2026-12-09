@@ -1,0 +1,1521 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PAT CHEMICAL | Right Chemistry for Better Tomorrow</title>
+  <meta name="description" content="PAT CHEMICAL — Manufacturer, Supplier & Stockist of 645+ Organic, Inorganic, Industrial Raw Materials, Solvents & Specialty Chemicals. Valsad, Bhiwandi, Vapi & Ankleshwar." />
+
+  <!-- Google Fonts: Cormorant Garamond (Royal Display Accent), Plus Jakarta Sans & Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Inter:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            display: ['Plus Jakarta Sans', 'sans-serif'],
+            royal: ['Cormorant Garamond', 'serif'],
+          },
+          colors: {
+            alabaster: {
+              50: '#FDFCFA',
+              100: '#FAF8F5',
+              200: '#F3EFE6',
+              300: '#E8DFCE',
+            },
+            royal: {
+              950: '#141F33',
+              900: '#1E2D4A',
+              800: '#2A3E63',
+              700: '#38517D',
+              600: '#4A6899',
+            },
+            champagne: {
+              300: '#DEC99D',
+              400: '#C9AE74',
+              500: '#B89656',
+              600: '#9A7B40',
+            },
+            ink: {
+              900: '#243042',
+              700: '#3E4C61',
+              600: '#4E5D73',
+              500: '#68768C',
+            }
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    /* Subtle Low-Contrast Royale Gradients & Molecular Graffiti */
+    .bg-royal-canvas {
+      background: linear-gradient(135deg, #FAF8F5 0%, #F2EDE3 55%, #FAF8F5 100%);
+    }
+    .bg-royal-soft-band {
+      background: linear-gradient(180deg, #F4EFE6 0%, #FAF8F5 50%, #F3EEE4 100%);
+    }
+    .bg-royal-sapphire {
+      background: linear-gradient(135deg, #1E2D4A 0%, #2A3F66 55%, #19263E 100%);
+    }
+    .bg-royal-card {
+      background: linear-gradient(145deg, rgba(255, 255, 255, 0.92) 0%, rgba(250, 248, 245, 0.86) 100%);
+    }
+    .glass-royal {
+      background: rgba(255, 253, 249, 0.10);
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+      border: 1px solid rgba(222, 201, 157, 0.28);
+    }
+    .glass-light-panel {
+      background: rgba(255, 254, 251, 0.82);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border: 1px solid rgba(184, 150, 86, 0.22);
+    }
+
+    /* Ultra-subtle tiled hexagonal molecular graffiti overlay */
+    .chem-graffiti-pattern {
+      background-image: url("data:image/svg+xml,%3Csvg width='160' height='140' viewBox='0 0 160 140' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' stroke='%231E2D4A' stroke-opacity='0.045' stroke-width='1.1'%3E%3Cpolygon points='45,12 72,28 72,58 45,74 18,58 18,28'/%3E%3Ccircle cx='45' cy='43' r='13' stroke-dasharray='3 2'/%3E%3Cline x1='72' y1='28' x2='96' y2='14'/%3E%3Cline x1='72' y1='58' x2='98' y2='73'/%3E%3Cpolygon points='122,68 145,81 145,107 122,120 99,107 99,81'/%3E%3Ccircle cx='122' cy='68' r='2.2' fill='%23B89656' fill-opacity='0.09'/%3E%3Ccircle cx='45' cy='12' r='2.2' fill='%23B89656' fill-opacity='0.09'/%3E%3Ctext x='8' y='125' font-family='monospace' font-size='9' fill='%231E2D4A' fill-opacity='0.05' stroke='none'%3EC6H6 • pH 7.0%3C/text%3E%3C/g%3E%3C/svg%3E");
+    }
+
+    /* Custom smooth scrollbar */
+    ::-webkit-scrollbar {
+      width: 8px;
+      height: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #F3EFE6;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #C5B9A5;
+      border-radius: 9999px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #1E2D4A;
+    }
+  </style>
+</head>
+<body class="bg-royal-canvas text-ink-900 font-sans antialiased selection:bg-royal-900 selection:text-alabaster-50 overflow-x-hidden">
+
+  <!-- ==================== TOAST NOTIFICATION ==================== -->
+  <div id="toast" class="fixed bottom-6 right-6 z-50 transform translate-y-24 opacity-0 transition-all duration-300 pointer-events-none">
+    <div class="bg-royal-900 text-alabaster-50 px-5 py-3.5 rounded-2xl shadow-2xl border border-champagne-400/40 flex items-center gap-3 max-w-sm">
+      <div class="w-8 h-8 rounded-full bg-champagne-500/20 text-champagne-300 flex items-center justify-center shrink-0">
+        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+      </div>
+      <div>
+        <p id="toast-title" class="text-sm font-semibold text-white">Action Completed</p>
+        <p id="toast-desc" class="text-xs text-alabaster-200 mt-0.5">Your enquiry has been prepared.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== STICKY HEADER / NAVBAR ==================== -->
+  <header class="sticky top-0 z-40 bg-alabaster-50/90 backdrop-blur-md border-b border-alabaster-300/80 transition-all">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-20">
+        <!-- PAT CHEMICAL Royal Vector Crest + Wordmark (Swap <img> src if using local PNG/SVG file) -->
+        <a href="#home" class="flex items-center gap-3.5 group focus:outline-none">
+          <div class="relative w-12 h-12 rounded-2xl bg-royal-sapphire flex items-center justify-center shadow-sm border border-champagne-400/40 group-hover:border-champagne-400 transition-all duration-300">
+            <!-- Custom Royal PAT CHEMICAL Molecular Crest SVG -->
+            <svg class="w-8 h-8" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <!-- Outer Royal Hexagonal Ring -->
+              <polygon points="24,3 42,13.5 42,34.5 24,45 6,34.5 6,13.5" stroke="#DEC99D" stroke-width="2.2" stroke-linejoin="round"/>
+              <!-- Inner Flask & Benzene Fusion -->
+              <path d="M20 12H28M22 12V19L15.5 31C14.8 32.3 15.7 34 17.2 34H30.8C32.3 34 33.2 32.3 32.5 31L26 19V12" stroke="#FAF8F5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              <!-- Champagne Liquid Meniscus -->
+              <path d="M17.5 28.5H30.5L32.2 31.8C32.5 32.5 32 33.3 31.2 33.3H16.8C16 33.3 15.5 32.5 15.8 31.8L17.5 28.5Z" fill="#B89656"/>
+              <!-- Molecular Orbit Nodes -->
+              <circle cx="24" cy="3" r="2.2" fill="#B89656"/>
+              <circle cx="42" cy="34.5" r="2.2" fill="#B89656"/>
+              <circle cx="6" cy="34.5" r="2.2" fill="#B89656"/>
+            </svg>
+          </div>
+          <div>
+            <div class="flex items-center gap-1.5">
+              <span class="font-display font-extrabold text-xl sm:text-2xl tracking-tight text-royal-900 leading-none">
+                PAT <span class="text-champagne-600">CHEMICAL</span>
+              </span>
+            </div>
+            <span class="text-[10px] sm:text-[11px] font-medium tracking-wider uppercase text-ink-500 block mt-1">
+              Right Chemistry for Better Tomorrow
+            </span>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation -->
+        <nav class="hidden lg:flex items-center gap-7">
+          <a href="#home" class="text-sm font-semibold text-ink-700 hover:text-royal-900 transition-colors">Home</a>
+          <a href="#products" class="text-sm font-semibold text-ink-700 hover:text-royal-900 transition-colors">Products (645+)</a>
+          <a href="#industries" class="text-sm font-semibold text-ink-700 hover:text-royal-900 transition-colors">Industries</a>
+          <a href="#about" class="text-sm font-semibold text-ink-700 hover:text-royal-900 transition-colors">About Us</a>
+          <a href="#contact" class="text-sm font-semibold text-ink-700 hover:text-royal-900 transition-colors">Contact</a>
+        </nav>
+
+        <!-- Warehouse Quick Pill + Get a Quote CTA -->
+        <div class="flex items-center gap-3">
+          <span class="hidden xl:inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-alabaster-200/90 border border-champagne-400/30 text-[11px] font-semibold text-royal-900">
+            <span class="w-1.5 h-1.5 rounded-full bg-champagne-600"></span>
+            Bhiwandi • Vapi • Ankleshwar
+          </span>
+          <a href="#contact" class="hidden sm:inline-flex items-center gap-2 bg-royal-sapphire hover:opacity-95 text-alabaster-50 text-sm font-semibold px-5 py-2.5 rounded-xl shadow-sm border border-champagne-400/30 transition-all duration-200">
+            <span>Get a Quote</span>
+            <svg class="w-4 h-4 text-champagne-300" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>
+          </a>
+          <button id="mobile-menu-btn" aria-label="Toggle navigation" class="lg:hidden p-2.5 rounded-xl text-royal-900 hover:bg-alabaster-200 focus:outline-none">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/></svg>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobile-menu" class="hidden lg:hidden bg-alabaster-50 border-t border-alabaster-300 px-4 pt-3 pb-5 space-y-2 shadow-lg">
+      <a href="#home" class="mobile-nav-link block px-3 py-2.5 rounded-xl text-base font-semibold text-royal-900 hover:bg-alabaster-200">Home</a>
+      <a href="#products" class="mobile-nav-link block px-3 py-2.5 rounded-xl text-base font-semibold text-royal-900 hover:bg-alabaster-200">Products Catalogue (645+)</a>
+      <a href="#industries" class="mobile-nav-link block px-3 py-2.5 rounded-xl text-base font-semibold text-royal-900 hover:bg-alabaster-200">Industries Served</a>
+      <a href="#about" class="mobile-nav-link block px-3 py-2.5 rounded-xl text-base font-semibold text-royal-900 hover:bg-alabaster-200">About Us</a>
+      <a href="#contact" class="mobile-nav-link block px-3 py-2.5 rounded-xl text-base font-semibold text-royal-900 hover:bg-alabaster-200">Contact</a>
+      <div class="pt-2">
+        <a href="#contact" class="mobile-nav-link w-full flex items-center justify-center gap-2 bg-royal-sapphire text-alabaster-50 font-semibold py-3 rounded-xl shadow">
+          Get a Quote Now
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- ==================== 1. HERO SECTION (LOW-CONTRAST ROYALE + SUBTLE CHEMICAL GRAFFITI) ==================== -->
+  <section id="home" class="relative bg-royal-canvas chem-graffiti-pattern overflow-hidden border-b border-alabaster-300/80">
+    <!-- Subtle Royal Ambient Gradient Blobs -->
+    <div class="absolute -top-28 -left-24 w-96 h-96 rounded-full bg-champagne-400/15 blur-3xl pointer-events-none"></div>
+    <div class="absolute top-1/3 right-0 w-[440px] h-[440px] rounded-full bg-royal-700/10 blur-3xl pointer-events-none"></div>
+
+    <!-- Custom Chemical Graffiti Watermark Artwork (Right Background) -->
+    <svg class="hidden md:block absolute right-6 top-8 w-[460px] h-[460px] text-royal-900/[0.05] pointer-events-none" viewBox="0 0 400 400" fill="none">
+      <!-- Interconnected Benzene Rings -->
+      <polygon points="150,40 202,70 202,130 150,160 98,130 98,70" stroke="currentColor" stroke-width="2.5"/>
+      <circle cx="150" cy="100" r="28" stroke="currentColor" stroke-width="2" stroke-dasharray="6 4"/>
+      <polygon points="254,100 306,130 306,190 254,220 202,190 202,130" stroke="currentColor" stroke-width="2.5"/>
+      <line x1="202" y1="70" x2="245" y2="45" stroke="currentColor" stroke-width="2.2"/>
+      <line x1="306" y1="130" x2="352" y2="104" stroke="currentColor" stroke-width="2.2"/>
+      <line x1="254" y1="220" x2="254" y2="270" stroke="currentColor" stroke-width="2.2"/>
+      <!-- Erlenmeyer Laboratory Flask Sketch -->
+      <path d="M95 235H135M106 235V265L75 325C71 332 76 340 84 340H146C154 340 159 332 155 325L124 265V235" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+      <line x1="86" y1="308" x2="144" y2="308" stroke="currentColor" stroke-width="2" stroke-dasharray="4 3"/>
+      <!-- Subtle Formula Graffiti -->
+      <text x="275" y="295" font-family="monospace" font-size="16" font-weight="bold" fill="currentColor">H2SO4 • NaOH</text>
+      <text x="268" y="318" font-family="monospace" font-size="13" fill="currentColor">ASSAY ≥ 99.5%</text>
+    </svg>
+
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 sm:py-22 lg:py-26 relative z-10">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+        <!-- Left Positioning Copy -->
+        <div class="lg:col-span-7 space-y-6">
+          <div class="inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full bg-alabaster-200/90 border border-champagne-400/40 text-royal-900 text-xs sm:text-sm font-semibold tracking-wide shadow-2xs">
+            <span class="w-2 h-2 rounded-full bg-champagne-600"></span>
+            Manufacturer • Supplier • Stockist — Valsad, Bhiwandi, Vapi &amp; Ankleshwar
+          </div>
+
+          <h1 class="font-display text-3xl sm:text-5xl lg:text-[52px] font-extrabold tracking-tight leading-[1.13] text-ink-900">
+            Right chemistry for a <span class="text-transparent bg-clip-text bg-gradient-to-r from-royal-900 via-royal-700 to-champagne-600">better tomorrow.</span>
+          </h1>
+
+          <p class="text-base sm:text-lg text-ink-600 leading-relaxed max-w-2xl">
+            <strong class="text-royal-900 font-semibold">PAT CHEMICAL</strong> deals and supplies in <strong class="text-royal-900 font-semibold">more than 600 industrial &amp; specialty chemical products</strong> across India. Operating as an integrated <span class="text-royal-900 font-medium underline decoration-champagne-500/70 underline-offset-4">Manufacturer, Supplier, and Stockist</span>, we deliver batch-verified purity, complete COA/MSDS documentation, and prompt dispatch from our warehouses in <strong>Bhiwandi, Vapi, and Ankleshwar</strong>.
+          </p>
+
+          <!-- Essential Chemical Divisions -->
+          <div class="pt-1">
+            <p class="text-xs uppercase tracking-widest text-ink-500 font-bold mb-3">Core Chemical Divisions</p>
+            <div class="flex flex-wrap gap-2">
+              <span class="px-3.5 py-1.5 rounded-xl bg-white/80 border border-alabaster-300 text-xs sm:text-sm font-semibold text-royal-900 shadow-2xs">Organic Chemicals</span>
+              <span class="px-3.5 py-1.5 rounded-xl bg-white/80 border border-alabaster-300 text-xs sm:text-sm font-semibold text-royal-900 shadow-2xs">Inorganic Chemicals</span>
+              <span class="px-3.5 py-1.5 rounded-xl bg-white/80 border border-alabaster-300 text-xs sm:text-sm font-semibold text-royal-900 shadow-2xs">Industrial Raw Materials</span>
+              <span class="px-3.5 py-1.5 rounded-xl bg-white/80 border border-alabaster-300 text-xs sm:text-sm font-semibold text-ink-700 shadow-2xs">Solvents &amp; Esters</span>
+              <span class="px-3.5 py-1.5 rounded-xl bg-white/80 border border-alabaster-300 text-xs sm:text-sm font-semibold text-ink-700 shadow-2xs">Chelating Agents &amp; Phosphates</span>
+              <span class="px-3.5 py-1.5 rounded-xl bg-white/80 border border-alabaster-300 text-xs sm:text-sm font-semibold text-ink-700 shadow-2xs">Specialty Intermediates</span>
+            </div>
+          </div>
+
+          <!-- Primary & Secondary CTAs -->
+          <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-4 pt-3">
+            <a href="#products" class="inline-flex items-center justify-center gap-2.5 bg-royal-sapphire hover:opacity-95 text-alabaster-50 font-bold px-7 py-4 rounded-xl shadow-md border border-champagne-400/30 transition-all duration-200 text-sm sm:text-base">
+              <svg class="w-5 h-5 text-champagne-300" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/></svg>
+              <span>Browse 645+ Products</span>
+            </a>
+            <a href="#contact" class="inline-flex items-center justify-center gap-2 bg-white/90 hover:bg-white text-royal-900 border border-champagne-400/50 font-bold px-7 py-4 rounded-xl shadow-2xs transition-all duration-200 text-sm sm:text-base">
+              <span>Request Bulk Quote</span>
+              <svg class="w-4 h-4 text-champagne-600" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Right Visual Card + Operational Metrics -->
+        <div class="lg:col-span-5">
+          <div class="relative rounded-3xl overflow-hidden border border-champagne-400/35 shadow-xl bg-white">
+            <img
+              src="https://images.unsplash.com/photo-1532187863486-abf9dbad1b69?auto=format&fit=crop&w=1000&q=80"
+              onerror="this.src='https://placehold.co/800x600/1E2D4A/DEC99D?text=PAT+CHEMICAL+Quality+Lab+%26+Supply'"
+              alt="PAT CHEMICAL Analytical Quality Control & Formulations"
+              class="w-full h-72 sm:h-80 object-cover"
+            />
+            <div class="absolute inset-0 bg-gradient-to-t from-royal-950/90 via-royal-950/25 to-transparent"></div>
+
+            <!-- Overlaid Trust Stats -->
+            <div class="relative p-6 sm:p-7 -mt-24">
+              <div class="glass-royal rounded-2xl p-5 grid grid-cols-3 gap-4 text-center text-white">
+                <div>
+                  <p class="font-display text-2xl sm:text-3xl font-extrabold text-champagne-300">645+</p>
+                  <p class="text-[11px] sm:text-xs text-alabaster-200 font-medium mt-1">Indexed Grades</p>
+                </div>
+                <div class="border-x border-white/15">
+                  <p class="font-display text-2xl sm:text-3xl font-extrabold text-white">12</p>
+                  <p class="text-[11px] sm:text-xs text-alabaster-200 font-medium mt-1">Core Industries</p>
+                </div>
+                <div>
+                  <p class="font-display text-2xl sm:text-3xl font-extrabold text-champagne-300">3 Hubs</p>
+                  <p class="text-[11px] sm:text-xs text-alabaster-200 font-medium mt-1">MH &amp; GJ Stock</p>
+                </div>
+              </div>
+
+              <div class="mt-4 flex items-center justify-between text-xs text-alabaster-100 px-1">
+                <span class="flex items-center gap-1.5">
+                  <span class="w-2 h-2 rounded-full bg-champagne-400"></span>
+                  Batch-wise COA, MSDS &amp; TDS
+                </span>
+                <span class="text-champagne-300 font-semibold">Pan-India Logistics</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 2. THREE PILLARS VALUE STRIP ==================== -->
+  <section class="bg-alabaster-50 border-b border-alabaster-300/80 py-10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <div class="flex items-start gap-4 p-5 rounded-2xl bg-royal-card border border-alabaster-300 shadow-2xs">
+          <div class="w-12 h-12 rounded-xl bg-royal-900/10 text-royal-900 flex items-center justify-center shrink-0">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19.428 15.428a2 2 0 00-1.022-.547l-2.387-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547M8 4h8l-1 1v5.172a2 2 0 00.586 1.414l5 5c1.26 1.26.367 3.414-1.415 3.414H4.828c-1.782 0-2.674-2.154-1.414-3.414l5-5A2 2 0 009 10.172V5L8 4z"/></svg>
+          </div>
+          <div>
+            <h2 class="font-display font-bold text-royal-900 text-base">Manufacturer</h2>
+            <p class="text-xs sm:text-sm text-ink-600 mt-1 leading-relaxed">Captive production of select organic &amp; inorganic grades with in-process quality checks and batch-wise COA.</p>
+          </div>
+        </div>
+
+        <div class="flex items-start gap-4 p-5 rounded-2xl bg-royal-card border border-alabaster-300 shadow-2xs">
+          <div class="w-12 h-12 rounded-xl bg-champagne-500/15 text-champagne-600 flex items-center justify-center shrink-0">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3.055 11H5a2 2 0 012 2v1a2 2 0 002 2 2 2 0 012 2v2.945M8 3.935V5.5A2.5 2.5 0 0010.5 8h.5a2 2 0 012 2 2 2 0 104 0 2 2 0 012-2h1.064M15 20.488V18a2 2 0 012-2h3.064M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+          </div>
+          <div>
+            <h2 class="font-display font-bold text-royal-900 text-base">Supplier</h2>
+            <p class="text-xs sm:text-sm text-ink-600 mt-1 leading-relaxed">Long-standing tie-ups with reputed Indian and overseas producers ensuring consistent quality at scale.</p>
+          </div>
+        </div>
+
+        <div class="flex items-start gap-4 p-5 rounded-2xl bg-royal-card border border-alabaster-300 shadow-2xs">
+          <div class="w-12 h-12 rounded-xl bg-royal-900/10 text-royal-900 flex items-center justify-center shrink-0">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M20 7l-8-4-8 4m16 0l-8 4m8-4v10l-8 4m0-10L4 7m8 4v10M4 7v10l8 4"/></svg>
+          </div>
+          <div>
+            <h2 class="font-display font-bold text-royal-900 text-base">Stockist</h2>
+            <p class="text-xs sm:text-sm text-ink-600 mt-1 leading-relaxed">Ready stock at Bhiwandi, Vapi &amp; Ankleshwar warehouses for rapid dispatch in bags, drums &amp; carboys.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 3. INTERACTIVE 12-INDUSTRY MATRIX ==================== -->
+  <section id="industries" class="py-16 sm:py-20 bg-royal-soft-band chem-graffiti-pattern">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row md:items-end justify-between mb-10 gap-4">
+        <div>
+          <span class="text-xs font-bold uppercase tracking-widest text-champagne-600">Sector-Specific Formulations</span>
+          <h2 class="font-display text-2xl sm:text-4xl font-extrabold text-ink-900 mt-1">Industries We Serve</h2>
+          <p class="text-sm sm:text-base text-ink-600 mt-2 max-w-2xl">
+            Select any of the 12 core industries below to immediately filter our 645+ product catalogue for specialized grades and raw materials.
+          </p>
+        </div>
+        <a href="#products" class="text-sm font-bold text-royal-900 hover:text-champagne-600 inline-flex items-center gap-1.5 shrink-0 transition">
+          <span>View Full 645+ Catalogue</span>
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"/></svg>
+        </a>
+      </div>
+
+      <!-- 12 Industry Cards Grid -->
+      <div id="industries-grid" class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4 sm:gap-5"></div>
+    </div>
+  </section>
+
+  <!-- ==================== 4. INTERACTIVE PRODUCT CATALOGUE SECTION (645+ PRODUCTS) ==================== -->
+  <section id="products" class="py-16 sm:py-24 bg-alabaster-50 border-t border-alabaster-300 relative">
+    <!-- Subtle Chemical Graffiti Watermark on Left Margin -->
+    <svg class="hidden xl:block absolute left-4 top-32 w-64 h-64 text-royal-900/[0.04] pointer-events-none" viewBox="0 0 200 200" fill="none">
+      <circle cx="100" cy="100" r="70" stroke="currentColor" stroke-width="2" stroke-dasharray="8 6"/>
+      <polygon points="100,45 148,72.5 148,127.5 100,155 52,127.5 52,72.5" stroke="currentColor" stroke-width="2"/>
+      <text x="72" y="105" font-family="monospace" font-size="14" font-weight="bold" fill="currentColor">C6H12O6</text>
+    </svg>
+
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      <!-- Header -->
+      <div class="max-w-3xl mb-10">
+        <div class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-alabaster-200 border border-champagne-400/40 text-royal-900 text-xs font-bold mb-3">
+          <span class="w-2 h-2 rounded-full bg-champagne-600"></span>
+          <span>Complete 645+ Product Portfolio • Live Indexed Search &amp; Sort</span>
+        </div>
+        <h2 class="font-display text-2xl sm:text-4xl font-extrabold text-ink-900 leading-tight">
+          Every product, indexed by their appropriate names and industry and their category
+        </h2>
+        <p class="text-sm sm:text-base text-ink-600 mt-3 leading-relaxed">
+          Browse our entire product list plus 230+ specialized industrial grades across Organic Chemicals, Inorganic Chemicals, Raw Materials, Solvents, Water Treatment, Food &amp; Pharma, and Agrochemicals. Click <strong>Request Quote</strong> on any chemical to pre-fill your enquiry.
+        </p>
+      </div>
+
+      <!-- Search, Filter & Sort Control Bar -->
+      <div class="glass-light-panel rounded-2xl p-4 sm:p-6 shadow-sm mb-8">
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-4">
+          <!-- Live Search Input -->
+          <div class="md:col-span-4 relative">
+            <label for="search-input" class="block text-xs font-bold text-ink-700 uppercase tracking-wider mb-1.5">Search Chemical Name</label>
+            <div class="relative">
+              <input
+                type="text"
+                id="search-input"
+                placeholder="e.g. Benzotriazole, Caustic Soda, EDTA, Xylene..."
+                class="w-full pl-10 pr-4 py-2.5 bg-white border border-alabaster-300 rounded-xl text-sm text-ink-900 placeholder-ink-500/70 focus:outline-none focus:ring-2 focus:ring-royal-700 focus:border-royal-700 transition"
+              />
+              <svg class="w-4 h-4 text-ink-500 absolute left-3.5 top-3" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/></svg>
+            </div>
+          </div>
+
+          <!-- Category Filter -->
+          <div class="md:col-span-3">
+            <label for="category-filter" class="block text-xs font-bold text-ink-700 uppercase tracking-wider mb-1.5">Category</label>
+            <select id="category-filter" class="w-full px-3.5 py-2.5 bg-white border border-alabaster-300 rounded-xl text-sm text-ink-900 focus:outline-none focus:ring-2 focus:ring-royal-700">
+              <option value="ALL">All Categories</option>
+              <option value="Organic Chemicals">Organic Chemicals</option>
+              <option value="Inorganic Chemicals">Inorganic Chemicals</option>
+              <option value="Raw Material">Raw Material</option>
+              <option value="Solvents & Esters">Solvents &amp; Esters</option>
+              <option value="Specialty & Intermediates">Specialty &amp; Intermediates</option>
+              <option value="Water Treatment & Polymers">Water Treatment &amp; Polymers</option>
+              <option value="Food & Pharma Grades">Food &amp; Pharma Grades</option>
+              <option value="Agro & Minerals">Agro &amp; Minerals</option>
+            </select>
+          </div>
+
+          <!-- Industry Filter -->
+          <div class="md:col-span-3">
+            <label for="industry-filter" class="block text-xs font-bold text-ink-700 uppercase tracking-wider mb-1.5">Industry</label>
+            <select id="industry-filter" class="w-full px-3.5 py-2.5 bg-white border border-alabaster-300 rounded-xl text-sm text-ink-900 focus:outline-none focus:ring-2 focus:ring-royal-700">
+              <option value="ALL">All 12 Industries</option>
+              <option value="Paints & Coatings">Paints &amp; Coatings</option>
+              <option value="Water Treatment">Water Treatment</option>
+              <option value="Textiles">Textiles</option>
+              <option value="Pharmaceuticals">Pharmaceuticals</option>
+              <option value="Agrochemicals">Agrochemicals</option>
+              <option value="Ceramics & Glass">Ceramics &amp; Glass</option>
+              <option value="Metal Finishing">Metal Finishing</option>
+              <option value="Detergents & Home Care">Detergents &amp; Home Care</option>
+              <option value="Food Processing">Food Processing</option>
+              <option value="Rubber & Polymers">Rubber &amp; Polymers</option>
+              <option value="Construction Chemicals">Construction Chemicals</option>
+              <option value="Personal Care">Personal Care</option>
+            </select>
+          </div>
+
+          <!-- Form Filter -->
+          <div class="md:col-span-2">
+            <label for="form-filter" class="block text-xs font-bold text-ink-700 uppercase tracking-wider mb-1.5">Physical Form</label>
+            <select id="form-filter" class="w-full px-3.5 py-2.5 bg-white border border-alabaster-300 rounded-xl text-sm text-ink-900 focus:outline-none focus:ring-2 focus:ring-royal-700">
+              <option value="ALL">All Forms</option>
+              <option value="Powder">Powder</option>
+              <option value="Liquid">Liquid</option>
+              <option value="Crystals">Crystals</option>
+              <option value="Flakes">Flakes</option>
+              <option value="Granules">Granules</option>
+              <option value="Solution">Solution</option>
+            </select>
+          </div>
+        </div>
+
+        <!-- Secondary Control Row: Quick Category Pills, Sort & Reset -->
+        <div class="mt-4 pt-4 border-t border-alabaster-300/80 flex flex-col lg:flex-row lg:items-center justify-between gap-3">
+          <div class="flex flex-wrap items-center gap-2">
+            <span class="text-xs font-bold text-royal-900" id="results-count">Showing 645 indexed products</span>
+            <span class="hidden sm:inline text-alabaster-300">|</span>
+            <div class="flex flex-wrap gap-1.5">
+              <button type="button" onclick="quickCategoryFilter('ALL')" class="quick-cat-pill px-2.5 py-1 rounded-lg text-[11px] font-semibold bg-royal-900 text-white transition">All</button>
+              <button type="button" onclick="quickCategoryFilter('Organic Chemicals')" class="quick-cat-pill px-2.5 py-1 rounded-lg text-[11px] font-semibold bg-alabaster-200 text-ink-700 hover:bg-alabaster-300 transition">Organic</button>
+              <button type="button" onclick="quickCategoryFilter('Inorganic Chemicals')" class="quick-cat-pill px-2.5 py-1 rounded-lg text-[11px] font-semibold bg-alabaster-200 text-ink-700 hover:bg-alabaster-300 transition">Inorganic</button>
+              <button type="button" onclick="quickCategoryFilter('Raw Material')" class="quick-cat-pill px-2.5 py-1 rounded-lg text-[11px] font-semibold bg-alabaster-200 text-ink-700 hover:bg-alabaster-300 transition">Raw Material</button>
+              <button type="button" onclick="quickCategoryFilter('Solvents & Esters')" class="quick-cat-pill px-2.5 py-1 rounded-lg text-[11px] font-semibold bg-alabaster-200 text-ink-700 hover:bg-alabaster-300 transition">Solvents</button>
+            </div>
+          </div>
+
+          <div class="flex items-center gap-3">
+            <div class="flex items-center gap-2">
+              <label for="sort-select" class="text-xs font-bold text-ink-700">Sort:</label>
+              <select id="sort-select" class="px-3 py-1.5 bg-white border border-alabaster-300 rounded-lg text-xs font-semibold text-ink-900 focus:outline-none focus:ring-2 focus:ring-royal-700">
+                <option value="AZ">Name: A to Z</option>
+                <option value="ZA">Name: Z to A</option>
+                <option value="CAT">Category</option>
+              </select>
+            </div>
+            <button id="reset-filters-btn" class="px-3.5 py-1.5 rounded-lg bg-alabaster-200 hover:bg-alabaster-300 text-royal-900 text-xs font-bold transition">
+              Reset
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Products Grid -->
+      <div id="products-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5"></div>
+
+      <!-- Empty State -->
+      <div id="empty-state" class="hidden text-center py-16 px-4 bg-alabaster-100 rounded-3xl border border-dashed border-champagne-400">
+        <div class="w-14 h-14 rounded-2xl bg-alabaster-200 text-royal-900 flex items-center justify-center mx-auto mb-4">
+          <svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9.172 16.172a4 4 0 015.656 0M9 10h.01M15 10h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+        </div>
+        <h3 class="font-display text-lg font-bold text-ink-900">No exact match found in current filter</h3>
+        <p class="text-sm text-ink-600 max-w-md mx-auto mt-1.5">
+          Reset your active filters or send us your custom grade specification — our sourcing team in Valsad, Bhiwandi, Vapi &amp; Ankleshwar can arrange it immediately.
+        </p>
+        <div class="mt-5 flex justify-center gap-3">
+          <button onclick="resetAllFilters()" class="px-4 py-2 rounded-xl border border-alabaster-300 bg-white text-sm font-semibold text-ink-700 hover:bg-alabaster-200">Clear Filters</button>
+          <a href="#contact" class="px-5 py-2 rounded-xl bg-royal-sapphire text-white text-sm font-semibold shadow-sm">Request Custom Grade</a>
+        </div>
+      </div>
+
+      <!-- Pagination Controls -->
+      <div id="pagination-bar" class="mt-10 flex flex-col sm:flex-row items-center justify-between gap-4 pt-6 border-t border-alabaster-300">
+        <p id="pagination-info" class="text-xs sm:text-sm text-ink-600 font-medium"></p>
+        <div class="flex items-center gap-2">
+          <button id="prev-page-btn" class="px-4 py-2 rounded-xl border border-alabaster-300 bg-white text-sm font-semibold text-ink-700 hover:bg-alabaster-200 disabled:opacity-40 disabled:cursor-not-allowed transition">
+            Previous
+          </button>
+          <button id="next-page-btn" class="px-4 py-2 rounded-xl bg-royal-sapphire text-white text-sm font-semibold hover:opacity-95 disabled:opacity-40 disabled:cursor-not-allowed transition">
+            Next Page
+          </button>
+        </div>
+      </div>
+
+      <!-- Custom Sourcing Banner -->
+      <div class="mt-12 rounded-3xl bg-royal-sapphire p-6 sm:p-8 text-alabaster-50 flex flex-col md:flex-row items-center justify-between gap-6 shadow-lg border border-champagne-400/30">
+        <div>
+          <span class="text-xs font-bold uppercase tracking-widest text-champagne-300">645+ Total Indexed Catalogue</span>
+          <h3 class="font-display text-xl sm:text-2xl font-bold mt-1 text-white">Looking for specific assay, drum packing, or bulk tanker supply?</h3>
+          <p class="text-sm text-alabaster-200 mt-1">Our Bhiwandi, Vapi &amp; Ankleshwar warehouses dispatch pan-India with full COA, MSDS &amp; TDS documentation.</p>
+        </div>
+        <a href="#contact" class="shrink-0 bg-champagne-500 hover:bg-champagne-400 text-royal-950 font-bold px-6 py-3.5 rounded-xl text-sm transition shadow">
+          Send Custom Requirement
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 5. ABOUT US SECTION ==================== -->
+  <section id="about" class="py-16 sm:py-24 bg-royal-soft-band chem-graffiti-pattern border-t border-alabaster-300">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <!-- Top Narrative + Visual Split -->
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center mb-16">
+        <div class="lg:col-span-6 space-y-5">
+          <span class="text-xs font-bold uppercase tracking-widest text-champagne-600">About Us</span>
+          <h2 class="font-display text-3xl sm:text-4xl font-extrabold text-ink-900 leading-tight">
+            Right chemistry for a better tomorrow
+          </h2>
+          <p class="text-base text-ink-700 leading-relaxed">
+            <strong>Pat Chemical</strong> operates from <strong>No 408 Sai Shloka, Chanod, Valsad, Gujarat</strong> — at the heart of India's premier chemical corridor — supported by dedicated warehousing in <strong>Bhiwandi, Vapi, and Ankleshwar</strong>. We serve paints and coatings, water treatment, textiles, pharma, agrochemicals, ceramics, metal finishing, detergents, food processing, rubber &amp; polymers, construction chemicals, and personal care with a catalogue spanning organic chemicals, inorganic chemicals, and bulk industrial raw materials.
+          </p>
+          <p class="text-sm sm:text-base text-ink-600 leading-relaxed">
+            Grounded in technical integrity, batch-to-batch traceability, and reliable logistics, we partner with manufacturers across India to keep production lines supplied without interruption.
+          </p>
+
+          <!-- Quality & Compliance Credentials Strip -->
+          <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 pt-2">
+            <div class="p-3.5 rounded-2xl bg-white/90 border border-alabaster-300 text-center shadow-2xs">
+              <p class="font-display font-extrabold text-royal-900 text-sm">Batch COA</p>
+              <p class="text-[11px] text-ink-500 mt-0.5">Lab Verified Assay</p>
+            </div>
+            <div class="p-3.5 rounded-2xl bg-white/90 border border-alabaster-300 text-center shadow-2xs">
+              <p class="font-display font-extrabold text-champagne-600 text-sm">MSDS &amp; TDS</p>
+              <p class="text-[11px] text-ink-500 mt-0.5">Safety Dossiers</p>
+            </div>
+            <div class="p-3.5 rounded-2xl bg-white/90 border border-alabaster-300 text-center shadow-2xs">
+              <p class="font-display font-extrabold text-royal-900 text-sm">UN Packing</p>
+              <p class="text-[11px] text-ink-500 mt-0.5">Bags, Drums, Carboys</p>
+            </div>
+            <div class="p-3.5 rounded-2xl bg-white/90 border border-alabaster-300 text-center shadow-2xs">
+              <p class="font-display font-extrabold text-champagne-600 text-sm">3 Warehouses</p>
+              <p class="text-[11px] text-ink-500 mt-0.5">Bhiwandi • Vapi • Ankleshwar</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Industrial Warehouse & Corridor Visual -->
+        <div class="lg:col-span-6">
+          <div class="relative rounded-3xl overflow-hidden shadow-lg border border-champagne-400/35 bg-white">
+            <img
+              src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=1000&q=80"
+              onerror="this.src='https://placehold.co/800x550/1E2D4A/DEC99D?text=PAT+CHEMICAL+Warehousing+%26+Supply'"
+              alt="PAT CHEMICAL Industrial Operations and Quality Control"
+              class="w-full h-72 sm:h-96 object-cover"
+            />
+            <div class="p-6 bg-white flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+              <div>
+                <p class="text-xs font-bold uppercase tracking-wider text-champagne-600">Strategic Warehousing Network</p>
+                <p class="font-display font-bold text-royal-900 text-base mt-0.5">Bhiwandi • Vapi • Ankleshwar</p>
+              </div>
+              <span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-alabaster-200 text-royal-900 text-xs font-bold">
+                <span class="w-2 h-2 rounded-full bg-champagne-600"></span>
+                Ready Stock Dispatch
+              </span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Manufacturer / Supplier / Stockist Detailed Cards -->
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-16">
+        <div class="bg-royal-card rounded-3xl p-7 border border-alabaster-300 shadow-2xs hover:shadow-md transition">
+          <div class="w-12 h-12 rounded-2xl bg-royal-sapphire text-champagne-300 flex items-center justify-center font-display font-bold text-lg mb-5">M</div>
+          <h3 class="font-display text-xl font-bold text-ink-900">Manufacturer</h3>
+          <p class="text-sm text-ink-600 mt-2.5 leading-relaxed">
+            Own production of selected organic and inorganic grades with in-process quality checks and batch-wise COA.
+          </p>
+        </div>
+
+        <div class="bg-royal-card rounded-3xl p-7 border border-alabaster-300 shadow-2xs hover:shadow-md transition">
+          <div class="w-12 h-12 rounded-2xl bg-champagne-500/20 text-champagne-600 border border-champagne-400/40 flex items-center justify-center font-display font-bold text-lg mb-5">S</div>
+          <h3 class="font-display text-xl font-bold text-ink-900">Supplier</h3>
+          <p class="text-sm text-ink-600 mt-2.5 leading-relaxed">
+            Long-standing tie-ups with reputed Indian and overseas producers let us supply consistent quality at scale.
+          </p>
+        </div>
+
+        <div class="bg-royal-card rounded-3xl p-7 border border-alabaster-300 shadow-2xs hover:shadow-md transition">
+          <div class="w-12 h-12 rounded-2xl bg-royal-sapphire text-champagne-300 flex items-center justify-center font-display font-bold text-lg mb-5">ST</div>
+          <h3 class="font-display text-xl font-bold text-ink-900">Stockist</h3>
+          <p class="text-sm text-ink-600 mt-2.5 leading-relaxed">
+            Ready stock at Bhiwandi, Vapi &amp; Ankleshwar for fast-moving items — bags, drums and carboys dispatched within stipulated days.
+          </p>
+        </div>
+      </div>
+
+      <!-- How We Work 4-Step Timeline -->
+      <div class="bg-white/95 rounded-3xl p-7 sm:p-10 border border-alabaster-300 shadow-sm">
+        <div class="flex flex-col sm:flex-row sm:items-end justify-between mb-8 gap-4">
+          <div>
+            <span class="text-xs font-bold uppercase tracking-widest text-champagne-600">Streamlined Procurement</span>
+            <h3 class="font-display text-2xl sm:text-3xl font-extrabold text-ink-900 mt-1">How we work</h3>
+          </div>
+          <p class="text-xs sm:text-sm text-ink-500">Transparent from first enquiry to factory-gate delivery</p>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+          <div class="relative p-6 rounded-2xl bg-alabaster-100 border border-alabaster-300/80">
+            <span class="font-display text-3xl font-extrabold text-champagne-600/40 block mb-3">01</span>
+            <h4 class="font-display font-bold text-ink-900 text-base">Share your requirement</h4>
+            <p class="text-sm text-ink-600 mt-2 leading-relaxed">Product name, grade, quantity and delivery location.</p>
+          </div>
+
+          <div class="relative p-6 rounded-2xl bg-alabaster-100 border border-alabaster-300/80">
+            <span class="font-display text-3xl font-extrabold text-champagne-600/40 block mb-3">02</span>
+            <h4 class="font-display font-bold text-ink-900 text-base">Quote &amp; documentation</h4>
+            <p class="text-sm text-ink-600 mt-2 leading-relaxed">Best landed price with TDS, MSDS and COA on request.</p>
+          </div>
+
+          <div class="relative p-6 rounded-2xl bg-alabaster-100 border border-alabaster-300/80">
+            <span class="font-display text-3xl font-extrabold text-champagne-600/40 block mb-3">03</span>
+            <h4 class="font-display font-bold text-ink-900 text-base">Packing to suit</h4>
+            <p class="text-sm text-ink-600 mt-2 leading-relaxed">Bags, drums, or carboys as per handling needs.</p>
+          </div>
+
+          <div class="relative p-6 rounded-2xl bg-alabaster-100 border border-alabaster-300/80">
+            <span class="font-display text-3xl font-extrabold text-champagne-600/40 block mb-3">04</span>
+            <h4 class="font-display font-bold text-ink-900 text-base">Dispatch &amp; support</h4>
+            <p class="text-sm text-ink-600 mt-2 leading-relaxed">Pan-India logistics with tracked delivery and repeat-order pricing.</p>
+          </div>
+        </div>
+
+        <!-- Talk to Our Team & Browse Catalogue CTA Bar -->
+        <div class="mt-10 pt-8 border-t border-alabaster-300 flex flex-col md:flex-row items-center justify-between gap-6">
+          <div>
+            <h4 class="font-display text-lg sm:text-xl font-bold text-ink-900">Ready to streamline your chemical supply chain?</h4>
+            <p class="text-sm text-ink-600 mt-0.5">Connect directly with our Sales &amp; Purchase desks in Valsad, Bhiwandi, Vapi &amp; Ankleshwar.</p>
+          </div>
+          <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-3 w-full md:w-auto">
+            <a href="#products" class="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl border-2 border-royal-900 text-royal-900 hover:bg-royal-900 hover:text-white font-bold text-sm transition">
+              Browse catalogue
+            </a>
+            <a href="#contact" class="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl bg-royal-sapphire hover:opacity-95 text-alabaster-50 font-bold text-sm shadow-sm transition">
+              Talk to our team
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 6. GLASSMORPHISM CONTACT & QUOTE SECTION ==================== -->
+  <section id="contact" class="relative py-16 sm:py-24 bg-royal-sapphire text-alabaster-50 overflow-hidden">
+    <!-- Subtle Royal Ambient Glow Orbs -->
+    <div class="absolute top-10 left-10 w-80 h-80 bg-champagne-400/15 rounded-full blur-3xl pointer-events-none"></div>
+    <div class="absolute bottom-10 right-10 w-96 h-96 bg-royal-600/25 rounded-full blur-3xl pointer-events-none"></div>
+
+    <!-- Subtle Chemical Graffiti Watermark on Dark Royal Section -->
+    <svg class="absolute right-8 top-10 w-96 h-96 text-champagne-300/[0.05] pointer-events-none" viewBox="0 0 260 260" fill="none">
+      <polygon points="130,20 215,69 215,167 130,216 45,167 45,69" stroke="currentColor" stroke-width="2"/>
+      <polygon points="130,52 187,85 187,151 130,184 73,151 73,85" stroke="currentColor" stroke-width="1.5"/>
+      <circle cx="130" cy="118" r="24" stroke="currentColor" stroke-width="1.5"/>
+    </svg>
+
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      <div class="max-w-2xl mb-12">
+        <span class="text-xs font-bold uppercase tracking-widest text-champagne-300">Contact &amp; Instant Quote Desk</span>
+        <h2 class="font-display text-3xl sm:text-4xl font-extrabold text-white mt-1.5">Tell us what you need sourced</h2>
+        <p class="text-sm sm:text-base text-alabaster-200 mt-2">
+          Share your chemical specifications below to prepare a structured quotation request directly to our Sales &amp; Purchase team.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+        <!-- Left: Glassmorphism Enquiry Form -->
+        <div class="lg:col-span-7 glass-royal rounded-3xl p-6 sm:p-9 shadow-2xl">
+          <form id="enquiry-form" class="space-y-5" novalidate>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div>
+                <label for="f-name" class="block text-xs font-semibold uppercase tracking-wider text-champagne-300 mb-1.5">Your name *</label>
+                <input type="text" id="f-name" required placeholder="e.g. Rajesh Patel" class="w-full px-4 py-3 rounded-xl bg-white/10 border border-champagne-300/25 text-white placeholder-alabaster-300/60 text-sm focus:outline-none focus:ring-2 focus:ring-champagne-400 focus:border-transparent" />
+              </div>
+              <div>
+                <label for="f-company" class="block text-xs font-semibold uppercase tracking-wider text-champagne-300 mb-1.5">Company</label>
+                <input type="text" id="f-company" placeholder="e.g. Apex Coatings Pvt Ltd" class="w-full px-4 py-3 rounded-xl bg-white/10 border border-champagne-300/25 text-white placeholder-alabaster-300/60 text-sm focus:outline-none focus:ring-2 focus:ring-champagne-400 focus:border-transparent" />
+              </div>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div>
+                <label for="f-email" class="block text-xs font-semibold uppercase tracking-wider text-champagne-300 mb-1.5">Email *</label>
+                <input type="email" id="f-email" required placeholder="procurement@company.com" class="w-full px-4 py-3 rounded-xl bg-white/10 border border-champagne-300/25 text-white placeholder-alabaster-300/60 text-sm focus:outline-none focus:ring-2 focus:ring-champagne-400 focus:border-transparent" />
+              </div>
+              <div>
+                <label for="f-phone" class="block text-xs font-semibold uppercase tracking-wider text-champagne-300 mb-1.5">Phone</label>
+                <input type="tel" id="f-phone" placeholder="+91 98XXX XXXXX" class="w-full px-4 py-3 rounded-xl bg-white/10 border border-champagne-300/25 text-white placeholder-alabaster-300/60 text-sm focus:outline-none focus:ring-2 focus:ring-champagne-400 focus:border-transparent" />
+              </div>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div>
+                <label for="f-product" class="block text-xs font-semibold uppercase tracking-wider text-champagne-300 mb-1.5">Product required *</label>
+                <input type="text" id="f-product" required placeholder="e.g. Caustic Soda / Titanium Dioxide" class="w-full px-4 py-3 rounded-xl bg-white/10 border border-champagne-300/25 text-white placeholder-alabaster-300/60 text-sm focus:outline-none focus:ring-2 focus:ring-champagne-400 focus:border-transparent" />
+              </div>
+              <div>
+                <label for="f-qty" class="block text-xs font-semibold uppercase tracking-wider text-champagne-300 mb-1.5">Quantity (MT / Kg)</label>
+                <input type="text" id="f-qty" placeholder="e.g. 5 MT / 500 Kg" class="w-full px-4 py-3 rounded-xl bg-white/10 border border-champagne-300/25 text-white placeholder-alabaster-300/60 text-sm focus:outline-none focus:ring-2 focus:ring-champagne-400 focus:border-transparent" />
+              </div>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div>
+                <label for="f-packing" class="block text-xs font-semibold uppercase tracking-wider text-champagne-300 mb-1.5">Packing preferred</label>
+                <select id="f-packing" class="w-full px-4 py-3 rounded-xl bg-royal-900/95 border border-champagne-300/25 text-white text-sm focus:outline-none focus:ring-2 focus:ring-champagne-400">
+                  <option value="Bags (25kg / 50kg HDPE)">Bags (25kg / 50kg HDPE)</option>
+                  <option value="Drums (200L / 250kg HM-HDPE / MS)">Drums (200L / 250kg HM-HDPE / MS)</option>
+                  <option value="Carboys (35kg / 50kg)">Carboys (35kg / 50kg)</option>
+                  <option value="Bulk Tanker / IBC Tote">Bulk Tanker / IBC Tote</option>
+                  <option value="Standard / As Available">Standard / As Available</option>
+                </select>
+              </div>
+              <div>
+                <label for="f-location" class="block text-xs font-semibold uppercase tracking-wider text-champagne-300 mb-1.5">Delivery location</label>
+                <input type="text" id="f-location" placeholder="e.g. Vapi, Ankleshwar, Bhiwandi, Pune..." class="w-full px-4 py-3 rounded-xl bg-white/10 border border-champagne-300/25 text-white placeholder-alabaster-300/60 text-sm focus:outline-none focus:ring-2 focus:ring-champagne-400 focus:border-transparent" />
+              </div>
+            </div>
+
+            <div>
+              <label for="f-message" class="block text-xs font-semibold uppercase tracking-wider text-champagne-300 mb-1.5">Message</label>
+              <textarea id="f-message" rows="3" placeholder="Grade, packing preference, delivery location…" class="w-full px-4 py-3 rounded-xl bg-white/10 border border-champagne-300/25 text-white placeholder-alabaster-300/60 text-sm focus:outline-none focus:ring-2 focus:ring-champagne-400 focus:border-transparent"></textarea>
+            </div>
+
+            <!-- Form Validation Warning Box -->
+            <p id="form-error" class="hidden text-xs font-semibold text-amber-200 bg-royal-950/80 border border-champagne-400/50 px-4 py-2.5 rounded-xl">
+              Please fill in the required fields: Your name, Email, and Product required.
+            </p>
+
+            <!-- Action Buttons -->
+            <div class="pt-2 flex flex-col sm:flex-row flex-wrap gap-3">
+              <button type="submit" id="btn-send-mail" class="flex-1 min-w-[210px] inline-flex items-center justify-center gap-2 bg-champagne-500 hover:bg-champagne-400 text-royal-950 font-bold px-5 py-3.5 rounded-xl shadow-md transition text-sm">
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+                <span>Send to patchemical01@gmail.com</span>
+              </button>
+
+              <button type="button" id="btn-open-gmail" class="inline-flex items-center justify-center gap-2 bg-white/15 hover:bg-white/25 text-white border border-champagne-300/30 font-semibold px-5 py-3.5 rounded-xl transition text-sm">
+                <svg class="w-4 h-4 text-champagne-300" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
+                <span>Open in Gmail</span>
+              </button>
+
+              <button type="button" id="btn-copy-enquiry" class="inline-flex items-center justify-center gap-2 bg-royal-950/70 hover:bg-royal-950 text-champagne-300 border border-champagne-400/30 font-semibold px-5 py-3.5 rounded-xl transition text-sm">
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z"/></svg>
+                <span>Copy enquiry</span>
+              </button>
+            </div>
+
+            <p class="text-xs text-alabaster-200 flex items-center gap-2 pt-1">
+              <span class="w-2 h-2 rounded-full bg-champagne-400 shrink-0"></span>
+              Every enquiry goes straight to <strong class="text-white">patchemical01@gmail.com</strong> , <strong class="text-white">info@patchemical.in</strong> in a ready-to-read format.
+            </p>
+          </form>
+        </div>
+
+        <!-- Right: Updated Works, Warehouse, Sales/Purchase & Email Card -->
+        <div class="lg:col-span-5 space-y-6">
+          <div class="glass-royal rounded-3xl p-6 sm:p-8 space-y-6">
+            <div>
+              <span class="text-xs font-bold uppercase tracking-widest text-champagne-300">Direct Coordinates</span>
+              <h3 class="font-display text-2xl font-bold text-white mt-1">Works &amp; Office</h3>
+            </div>
+
+            <!-- Address (Updated as requested) -->
+            <div class="flex items-start gap-4">
+              <div class="w-11 h-11 rounded-2xl bg-champagne-500/20 text-champagne-300 flex items-center justify-center shrink-0 mt-0.5">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+              </div>
+              <div>
+                <p class="text-xs font-bold uppercase tracking-wider text-champagne-300">Address</p>
+                <p class="text-sm sm:text-base text-white font-medium mt-1 leading-relaxed">
+                  No 408 Sai Shloka Chanod Valsad Gujarat - 396195
+                </p>
+              </div>
+            </div>
+
+            <!-- Our Warehouse (Added as requested) -->
+            <div class="flex items-start gap-4 pt-4 border-t border-white/10">
+              <div class="w-11 h-11 rounded-2xl bg-champagne-500/20 text-champagne-300 flex items-center justify-center shrink-0 mt-0.5">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M20 7l-8-4-8 4m16 0l-8 4m8-4v10l-8 4m0-10L4 7m8 4v10M4 7v10l8 4"/></svg>
+              </div>
+              <div>
+                <p class="text-xs font-bold uppercase tracking-wider text-champagne-300">Our warehouse</p>
+                <p class="text-sm sm:text-base text-white font-semibold mt-1">
+                  Bhiwandi , Vapi , Ankleshwar
+                </p>
+              </div>
+            </div>
+
+            <!-- Call Us (Updated to Sales & Purchase as requested) -->
+            <div class="flex items-start gap-4 pt-4 border-t border-white/10">
+              <div class="w-11 h-11 rounded-2xl bg-champagne-500/20 text-champagne-300 flex items-center justify-center shrink-0 mt-0.5">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+              </div>
+              <div>
+                <p class="text-xs font-bold uppercase tracking-wider text-champagne-300">Call us</p>
+                <div class="mt-1.5 space-y-2">
+                  <a href="tel:+917698308294" class="flex items-center gap-2 text-base font-semibold text-white hover:text-champagne-300 transition">
+                    <span class="text-xs uppercase tracking-wider px-2 py-0.5 rounded bg-white/10 text-champagne-300">Sales</span>
+                    <span>7698308294</span>
+                  </a>
+                  <a href="tel:+919979255641" class="flex items-center gap-2 text-base font-semibold text-white hover:text-champagne-300 transition">
+                    <span class="text-xs uppercase tracking-wider px-2 py-0.5 rounded bg-white/10 text-champagne-300">Purchase</span>
+                    <span>9979255641</span>
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <!-- Email (Kept intact) -->
+            <div class="flex items-start gap-4 pt-4 border-t border-white/10">
+              <div class="w-11 h-11 rounded-2xl bg-champagne-500/20 text-champagne-300 flex items-center justify-center shrink-0 mt-0.5">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+              </div>
+              <div>
+                <p class="text-xs font-bold uppercase tracking-wider text-champagne-300">Email</p>
+                <div class="mt-1.5 space-y-1.5">
+                  <a href="mailto:patchemical01@gmail.com" class="block text-sm sm:text-base font-semibold text-champagne-300 hover:underline">patchemical01@gmail.com</a>
+                  <a href="mailto:info@patchemical.in" class="block text-sm sm:text-base font-semibold text-champagne-300 hover:underline">info@patchemical.in</a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Dispatch Guarantee Mini Card -->
+          <div class="rounded-2xl bg-champagne-500/15 border border-champagne-400/30 p-5 flex items-center gap-4">
+            <div class="w-10 h-10 rounded-xl bg-champagne-400/20 text-champagne-300 flex items-center justify-center shrink-0">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+            </div>
+            <div>
+              <p class="text-sm font-bold text-white">Same-Day Quotation Turnaround</p>
+              <p class="text-xs text-alabaster-200 mt-0.5">All enquiries receive landed pricing &amp; COA availability within business hours.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 7. ARCHITECTURAL FOOTER WITH CUSTOM PAT CHEMICAL LOGO EMBLEM ==================== -->
+  <footer class="bg-royal-950 border-t border-champagne-400/20 text-alabaster-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 sm:py-16">
+      <div class="grid grid-cols-1 md:grid-cols-12 gap-10 pb-12 border-b border-white/10">
+        <!-- Brand Column with Bespoke PAT CHEMICAL Logo Emblem (Replaces plain text) -->
+        <div class="md:col-span-5 space-y-4">
+          <a href="#home" class="inline-block group focus:outline-none" aria-label="PAT CHEMICAL Home">
+            <!-- Custom Royal Vector Logo Lockup (Replaceable with <img src="logo.png" alt="PAT CHEMICAL"> if desired) -->
+            <svg class="h-16 w-auto" viewBox="0 0 320 72" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <!-- Royal Crest Emblem -->
+              <rect x="2" y="4" width="64" height="64" rx="16" fill="#1E2D4A" stroke="#B89656" stroke-width="1.8"/>
+              <polygon points="34,11 54,22.5 54,45.5 34,57 14,45.5 14,22.5" stroke="#DEC99D" stroke-width="2" stroke-linejoin="round"/>
+              <path d="M29 21H39M31.5 21V29.5L23.5 44.5C22.7 46 23.8 48 25.5 48H42.5C44.2 48 45.3 46 44.5 44.5L36.5 29.5V21" stroke="#FAF8F5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M26 41H42L44 45.2C44.4 46 43.8 47 42.9 47H25.1C24.2 47 23.6 46 24 45.2L26 41Z" fill="#B89656"/>
+              <circle cx="34" cy="11" r="2.5" fill="#B89656"/>
+              <circle cx="54" cy="45.5" r="2.5" fill="#B89656"/>
+              <circle cx="14" cy="45.5" r="2.5" fill="#B89656"/>
+              <!-- Wordmark Lockup -->
+              <text x="80" y="34" font-family="'Plus Jakarta Sans', sans-serif" font-weight="800" font-size="25" letter-spacing="0.5" fill="#FAF8F5">PAT</text>
+              <text x="136" y="34" font-family="'Plus Jakarta Sans', sans-serif" font-weight="800" font-size="25" letter-spacing="0.5" fill="#DEC99D">CHEMICAL</text>
+              <line x1="80" y1="43" x2="298" y2="43" stroke="#B89656" stroke-opacity="0.45" stroke-width="1"/>
+              <text x="80" y="58" font-family="'Inter', sans-serif" font-weight="600" font-size="10.5" letter-spacing="1.6" fill="#DEC99D">RIGHT CHEMISTRY FOR BETTER TOMORROW</text>
+            </svg>
+          </a>
+          <p class="text-sm text-alabaster-300/80 leading-relaxed max-w-md">
+            Manufacturer, Supplier &amp; Stockist of 645+ Organic, Inorganic, Industrial Raw Materials, Solvents &amp; Specialty Chemicals serving India's core manufacturing sectors.
+          </p>
+        </div>
+
+        <!-- Explore Column -->
+        <div class="md:col-span-3 space-y-3">
+          <h4 class="font-display text-sm font-bold uppercase tracking-widest text-champagne-300">Explore</h4>
+          <ul class="space-y-2.5 text-sm">
+            <li><a href="#home" class="text-alabaster-200/80 hover:text-champagne-300 transition">Home</a></li>
+            <li><a href="#products" class="text-alabaster-200/80 hover:text-champagne-300 transition">Products Catalogue (645+)</a></li>
+            <li><a href="#industries" class="text-alabaster-200/80 hover:text-champagne-300 transition">Industries We Serve</a></li>
+            <li><a href="#about" class="text-alabaster-200/80 hover:text-champagne-300 transition">About Us &amp; Quality</a></li>
+            <li><a href="#contact" class="text-alabaster-200/80 hover:text-champagne-300 transition">Contact &amp; Get a Quote</a></li>
+          </ul>
+        </div>
+
+        <!-- Reach Us Column -->
+        <div class="md:col-span-4 space-y-3">
+          <h4 class="font-display text-sm font-bold uppercase tracking-widest text-champagne-300">Reach Us</h4>
+          <p class="text-sm text-alabaster-100 leading-relaxed">
+            No 408 Sai Shloka Chanod Valsad Gujarat - 396195
+          </p>
+          <p class="text-xs font-semibold text-champagne-300">
+            Warehouses: Bhiwandi , Vapi , Ankleshwar
+          </p>
+          <div class="pt-1 space-y-1 text-sm">
+            <a href="mailto:patchemical01@gmail.com" class="block text-champagne-300 hover:underline">patchemical01@gmail.com</a>
+            <a href="mailto:info@patchemical.in" class="block text-champagne-300 hover:underline">info@patchemical.in</a>
+          </div>
+          <div class="pt-1 space-y-1 text-sm font-medium text-white">
+            <a href="tel:+917698308294" class="block hover:text-champagne-300 transition">Sales: 7698308294</a>
+            <a href="tel:+919979255641" class="block hover:text-champagne-300 transition">Purchase: 9979255641</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-alabaster-300/60">
+        <p>&copy; <span id="year"></span> PAT CHEMICAL. All rights reserved.</p>
+        <p>Valsad (Gujarat) • Warehouses: Bhiwandi, Vapi &amp; Ankleshwar</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==================== JAVASCRIPT: COMPLETE 645+ PRODUCT DATABASE & FILTER ENGINE ==================== -->
+  <script>
+    // 1. 12 TARGET INDUSTRIES METADATA
+    const INDUSTRIES_DATA = [
+      { name: "Paints & Coatings", desc: "Pigments, extenders, resins, coalescing solvents & driers", tag: "Resins & Pigments" },
+      { name: "Water Treatment", desc: "Coagulants, flocculants, biocides, pH adjusters & chelants", tag: "ETP / STP / RO" },
+      { name: "Textiles", desc: "Desizing agents, scouring alkalis, peroxide stabilizers & dye fixers", tag: "Wet Processing" },
+      { name: "Pharmaceuticals", desc: "High-purity solvents, excipients, buffers & synthesis intermediates", tag: "API & Intermediates" },
+      { name: "Agrochemicals", desc: "Emulsifiers, carriers, technical intermediates & micronutrient salts", tag: "Crop Protection" },
+      { name: "Ceramics & Glass", desc: "Borates, feldspar modifiers, opacifiers, fluxes & metallic oxides", tag: "Glaze & Frit" },
+      { name: "Metal Finishing", desc: "Pickling acids, electroplating salts, degreasers & passivators", tag: "Surface Treatment" },
+      { name: "Detergents & Home Care", desc: "Surfactants, builders, optical brighteners & linear alkyl sulfonates", tag: "HPC Formulations" },
+      { name: "Food Processing", desc: "Food-grade acidulants, preservatives, phosphates & stabilizers", tag: "FCC / Food Grade" },
+      { name: "Rubber & Polymers", desc: "Accelerators, plasticizers, fillers, stearates & vulcanizing agents", tag: "Elastomers & PVC" },
+      { name: "Construction Chemicals", desc: "Superplasticizers, retarders, waterproofing siliconates & fibers", tag: "Admixtures" },
+      { name: "Personal Care", desc: "Humectants, emollients, mild surfactants & cosmetic-grade esters", tag: "Cosmeceuticals" }
+    ];
+
+    // 2. COMPLETE UPLOADED PDF PRODUCT LIST (~415 ITEMS) + 230+ EXPANDED HIGH-POTENTIAL CHEMICALS (~645 ITEMS TOTAL)
+    const RAW_PRODUCT_NAMES = [
+      // --- ALL PRODUCTS FROM UPLOADED PAT CHEMICAL PRODUCT LIST PDF (PAGES 1 TO 6) ---
+      "1-2-3 Benzotriazole", "4-Chlorobenzotrifluoride", "4-hydroxybenzoic Acid", "Acetanilide", "Acetic Acid",
+      "Acetone", "Acrylic Emulsion", "Alginic Acid", "Allyl Chloride", "Alumina",
+      "Aluminium Oxide", "Aluminium Dust", "Aluminium Fluoride", "Aluminium Hydroxide", "Aluminium Silicate",
+      "Aluminium Stearate", "Aluminium Sulphate", "Aluminium Trioxide", "Amino Acid", "Ammonia",
+      "Ammonium Bicarbonate", "Ammonium Bifluoride", "Ammonium Bromide", "Ammonium Ferric Citrate", "Ammonium Hydroxide",
+      "Ammonium Molybdate", "Ammonium Persulphate", "Ammonium Polyphosphate", "Ammonium Sulphate", "Ammonium Thiocyanate",
+      "Ammonium Thiosulfate", "Anthraquinone", "Ascorbic Acid", "Barium Carbonate", "Barium Chloride",
+      "Barium Fluoride", "Barium Hydroxide", "Barium Nitrate", "Barium Oxide", "Barium Peroxide",
+      "Barium Sulphate", "Basic Chromium Sulphate", "Bees Wax", "Bentonite", "Benzoic Acid",
+      "Benzophenone", "Benzotriazole", "Benzyl Alcohol", "Benzyl Benzoate", "Bismuth Oxide",
+      "Bismuth Trioxide", "Bleaching Powder", "Borax", "Borax Decahydrate", "Boric Acid",
+      "Boron Nitride", "Butyl Acrylate", "Butyl Cellosolve", "Butylated Hydroxy Anisole", "Butylated Hydroxytoluene",
+      "Butyric Acid", "Calcium Carbonate", "Calcium Chloride", "Calcium Fluoride", "Calcium Formate",
+      "Calcium Gluconate", "Calcium Hydroxide", "Calcium Hypochlorite", "Calcium Lignosulfonate", "Calcium Nitrate",
+      "Calcium Oxide", "Calcium Propionate", "Calcium Stearate", "Calcium Sulphate", "Capric Acid",
+      "Carbolic Acid", "Black Carbon", "Carbon Dioxide", "Carbon Disulfide", "Carboxy Methyl Cellulose",
+      "Caustic Soda", "Cellulose Acetate", "Cetrimonium Chloride", "Cetyl Alcohol", "China Clay",
+      "Chlorine Dioxide", "Chloroacetyl Chloride", "Chromic Acid", "Chromium Oxide", "Chromium Sulphate",
+      "Citric Acid", "Cobalt Chloride", "Cobalt Sulphate", "Coco Amido Propyl Betaine 30%", "Copper Carbonate",
+      "Copper Naphthenate", "Copper Nitrate", "Copper Oxide", "Copper Sulphate", "Cryolite",
+      "Cuprous Chloride", "Cyclohexanol", "Cyclohexanone", "Cyclohexylamine", "Defoamer",
+      "Denatonium Benzoate", "Dextrose", "Diammonium Hydrogen Phosphate", "Diammonium Phosphate", "Dibutyl Maleate",
+      "Dicalcium Phosphate", "Diethanolamine", "Diethylene Glycol", "Diisopropyl Ether", "Dimethyl Formamide",
+      "Dioctyl Phthalate", "Dipotassium Hydrogen Phosphate", "Dipotassium Phosphate", "Dipropylene Glycol", "Disodium Hydrogen Phosphate",
+      "Disodium Phosphate", "Dodecyl Benzene Sulphonic Acid", "Ester (Industrial Acetate Grade)", "EDTA Acid", "EDTA Calcium",
+      "EDTA Copper", "EDTA Disodium", "EDTA Ferric", "EDTA Ferrous", "EDTA Manganese",
+      "EDTA Tetrasodium", "EDTA Zinc", "Ethyl Vanillin", "Ethyl Acetate", "Ethyl Alcohol",
+      "Ethyl Cellulose", "Ethylene Vinyl Acetate", "Ferric Ammonium Citrate", "Ferric Chloride", "Ferric Nitrate",
+      "Ferric Oxide", "Ferric Sulphate", "Ferro Boron", "Ferro Manganese", "Ferro Titanium",
+      "Ferrous Ascorbate", "Ferrous Chloride", "Ferrous Fumarate", "Ferrous Sulphate", "Fluoroboric Acid",
+      "Fluorspar", "Folic Acid", "Formaldehyde", "Formic Acid", "Fumaric Acid",
+      "Fumed Silica", "Glycerin", "Glycine", "Glyphosate", "Graphite Powder",
+      "Guar Gum", "Gum Rosin", "Humic Acid", "Hydrated Lime", "Hydrobromic Acid",
+      "Hydrocarbon Resin", "Hydrochloric Acid", "Hydrogen Peroxide", "Hydroquinone", "Hydroxyethyl Cellulose",
+      "Hydroxyl Amine", "Hydroxyl Ammonium Chloride", "Hydroxyl Ammonium Sulfate", "Hydroxypropyl Methyl Cellulose", "Iron Oxide",
+      "Isopropyl Alcohol", "Isopropyl Palmitate", "Kaolin", "Kojic Acid", "Lactic Acid",
+      "Lanoline Anhydrous", "L-Ascorbic Acid", "Lead Fluoborate", "Lead Nitrate", "Lead Oxide",
+      "Limestone", "Linear Alkyl Benzene Sulfonate", "Liquid Ammonia", "Litharge", "Lithium Acetate",
+      "Lithium Bromide", "Lithium Carbonate", "Lithium Chloride", "Lithium Hydroxide", "Lithium Stearate",
+      "Lithium Tetraborate", "Lithopone", "Magnesium Bromide", "Magnesium Carbonate", "Magnesium Chloride",
+      "Magnesium Fluoride", "Magnesium Hydroxide", "Magnesium Nitrate", "Magnesium Oxide", "Magnesium Phosphate",
+      "Magnesium Silicate", "Magnesium Silicofluoride", "Magnesium Stearate", "Magnesium Sulphate", "Melamine",
+      "Maltodextrin", "Manganese Carbonate", "Manganese Dioxide", "Manganese Oxide", "Manganese Sulphate",
+      "Menthol Crystal", "Methyl Alcohol", "Methyl Bromide", "Methyl Cellulose", "Methyl Chloride",
+      "Methyl Ethyl Ketone", "Methyl Lactate", "Methyl Paraben", "Methyl Salicylate", "Molybdenum Disulphide",
+      "Mono Calcium Phosphate", "Mono Ethylene Glycol", "Mono Potassium Phosphate", "Monoammonium Phosphate", "Monoethanolamine",
+      "Monoethylamine", "Monosodium Phosphate", "N-Bromosuccinimide", "N-Butyl Chloride", "N-Chlorosuccinimide",
+      "Nickel Sulphate", "Nitric Acid", "Nitrobenzene", "N-Methyl-2-Pyrrolidone", "Nonylphenol Ethoxylate",
+      "Oleic Acid", "Oleyl Cetyl Alcohol", "Oxalic Acid", "Oxone", "Para Amino Phenol",
+      "Para Tertiary Butyl Catechol", "Para Toluene Sulphonic Acid", "Para-Chlorobenzotrifluoride", "Paraffin Wax", "Paraformaldehyde",
+      "Pentaerythritol", "Peracetic Acid", "Phosphoric Acid", "Phosphorous Pentoxide", "Phosphorus Acid",
+      "Poly Acrylamide", "Poly Aluminium Chloride", "Poly Glutamic Acid", "Polyethylene Glycol", "Polyquaternium",
+      "Polyvinyl Acetate", "Polyvinyl Alcohol", "Potassium Bicarbonate", "Potassium Bisulfate", "Potassium Bromate",
+      "Potassium Bromide", "Potassium Carbonate", "Potassium Chloride", "Potassium Citrate", "Potassium Dichromate",
+      "Potassium Diformate", "Potassium Fluoborate", "Potassium Fluoride", "Potassium Fluoroaluminate", "Potassium Hexafluoroaluminate",
+      "Potassium Humate", "Potassium Hydroxide", "Potassium Iodate", "Potassium Iodide", "Potassium Metabisulfite",
+      "Potassium Monopersulphate", "Potassium Nitrate", "Potassium Permanganate", "Potassium Persulphate", "Potassium Silicate",
+      "Potassium Sulphate", "Potassium Tetraborate", "Potassium Thiocyanate", "Potassium Titanium Fluoride", "Propylene Butylene Glycol",
+      "Propylene Glycol", "Rock Phosphate", "Salicylic Acid", "Selenium Dioxide", "Silica Gel",
+      "Silicon Carbide", "Silicon Dioxide", "Silicon Emulsion", "Silicone Oil", "Silver Acetate",
+      "Silver Bromide", "Silver Chloride", "Silver Chromate", "Silver Iodide", "Silver Nitrate",
+      "Soap Noodles", "Soda Ash", "Sodium Acetate", "Sodium Acid Pyrophosphate", "Sodium Alginate",
+      "Sodium Aluminate", "Sodium Azide", "Sodium Benzoate", "Sodium Bicarbonate", "Sodium Bisulphate",
+      "Sodium Bisulphite", "Sodium Borate", "Sodium Borohydride", "Sodium Bromide", "Sodium Carbonate",
+      "Sodium Carboxymethyl Cellulose", "Sodium Chloride", "Sodium Chlorite", "Sodium Citrate", "Sodium Cryolite",
+      "Sodium Dichloroisocyanurate", "Sodium Dichromate", "Sodium Fluoride", "Sodium Fluoroaluminate", "Sodium Formate",
+      "Sodium Gluconate", "Sodium Hexametaphosphate", "Sodium Hydrosulphide", "Sodium Hydrosulphite", "Sodium Hydroxide",
+      "Sodium Hypochlorite", "Sodium Iodide", "Sodium Lactate", "Sodium Lauryl Ether Sulphate", "Sodium Lauryl Sulfate",
+      "Sodium Lignosulfonate", "Sodium Metabisulphite", "Sodium Metasilicate", "Sodium Molybdate", "Sodium Monofluorophosphate",
+      "Sodium Nitrate", "Sodium Nitrite", "Sodium Perborate", "Sodium Percarbonate", "Sodium Polyacrylate",
+      "Sodium Propionate", "Sodium Saccharin", "Sodium Silicate", "Sodium Silico Fluoride", "Sodium Stannate",
+      "Sodium Stearate", "Sodium Sulphate", "Sodium Sulphide", "Sodium Sulphite", "Sodium Tetraborate",
+      "Sodium Thiosulphate", "Sodium Tripolyphosphate", "Sorbitol", "Stannous Chloride", "Stannous Fluoride",
+      "Stannous Sulphate", "Stearic Acid", "Strontium Fluoride", "Strontium Nitrate", "Succinic Acid",
+      "Sulphamic Acid", "Sulphur", "Tertiary Butyl Benzene", "Tertiary Butyl Chloride", "Tertiary Butyl Hydroquinone",
+      "Tetrasodium Pyrophosphate", "Thiourea", "Thiourea Dioxide", "Titanium Dioxide", "Toluene",
+      "Tricalcium Phosphate", "Trichloroethylene", "Trichloroisocyanuric Acid", "Triclosan", "Triethylene Glycol",
+      "Trisodium Orthophosphate", "Trisodium Phosphate", "Valeronitrile", "Xanthan Gum", "Zeolite",
+      "Zinc Ammonium Chloride", "Zinc Carbonate", "Zinc Chloride", "Zinc Oxide", "Zinc Phosphate",
+      "Zinc Stearate", "Zinc Sulphate", "Zirconium Alumina", "Zirconium Carbonate", "Zirconium Oxide",
+      "Zirconium Oxychloride", "Zirconium Silicate",
+
+      // --- 230+ EXPANDED HIGH-POTENTIAL INDUSTRIAL & SPECIALTY CHEMICALS ---
+      "Mixed Xylene", "Ortho Xylene", "Para Xylene", "Styrene Monomer", "Methyl Isobutyl Ketone (MIBK)",
+      "Tetrahydrofuran (THF)", "Dimethyl Sulfoxide (DMSO)", "Dichloromethane (MDC)", "Chloroform Technical", "Acetonitrile",
+      "Epichlorohydrin", "Bisphenol A", "Phthalic Anhydride Flakes", "Maleic Anhydride Briquettes", "Adipic Acid",
+      "Sebacic Acid", "Tartaric Acid", "Malic Acid", "Gluconic Acid 50%", "Adipic Dihydrazide",
+      "Triethanolamine (TEA 85% / 99%)", "Diisopropanolamine", "Morpholine", "Piperazine Anhydrous", "Pyridine Pure",
+      "Aniline Oil", "Phenol Crystal", "Resorcinol Technical", "Catechol", "Beta Naphthol",
+      "Alpha Naphthol", "Sodium Naphthalene Sulfonate (SNF)", "Melamine Formaldehyde Resin", "Urea Formaldehyde Resin", "Alkyd Resin",
+      "Epoxy Resin Liquid", "Polyurethane Prepolymer", "Chlorinated Paraffin Wax (CPW 52%)", "Dibutyl Phthalate (DBP)", "Diisononyl Phthalate (DINP)",
+      "Dioctyl Adipate (DOA)", "Tricresyl Phosphate (TCP)", "Tributyl Phosphate (TBP)", "Benzalkonium Chloride (BKC 50% / 80%)", "Cetylpyridinium Chloride",
+      "Cocamide DEA", "Cocamide MEA", "Lauryl Glucoside", "Decyl Glucoside", "Sodium Alpha Olefin Sulfonate (AOS)",
+      "Linear Alkyl Benzene Sulphonic Acid (LABSA 90%)", "Sodium Lauryl Sarcosinate", "Stearamidopropyl Dimethylamine", "Behentrimonium Chloride", "Guar Hydroxypropyltrimonium Chloride",
+      "Carbomer 940", "Triacetin", "Propylene Carbonate", "Ethylene Carbonate", "Gamma Butyrolactone (GBL)",
+      "N-Butyl Acetate", "Isobutyl Acetate", "Propyl Acetate", "Methyl Acetate", "Ethyl Lactate",
+      "Butyl Glycol Acetate", "Methoxy Propyl Acetate (PMA)", "Diacetone Alcohol (DAA)", "Hexylene Glycol", "Neopentyl Glycol",
+      "Trimethylolpropane (TMP)", "Dipentaerythritol", "Sorbitan Monostearate (Span 60)", "Polysorbate 20 (Tween 20)", "Polysorbate 80 (Tween 80)",
+      "Glyceryl Monostearate (GMS)", "Sodium Stearoyl Lactylate (SSL)", "Calcium Silicate", "Precipitated Silica", "Colloidal Silica",
+      "Talc Powder Micronized", "Dolomite Powder", "Calcite Powder", "Mica Powder", "Feldspar Powder",
+      "Quartz Silica Powder", "Wollastonite Powder", "Barytes Powder", "Red Iron Oxide Pigment", "Yellow Iron Oxide Pigment",
+      "Black Iron Oxide Pigment", "Ultramarine Blue", "Prussian Blue", "Chrome Yellow Pigment", "Phthalocyanine Blue",
+      "Phthalocyanine Green", "Quinacridone Violet", "Sodium Cyanide", "Potassium Cyanide", "Zinc Cyanide",
+      "Copper Cyanide", "Nickel Chloride Hexahydrate", "Nickel Carbonate", "Nickel Sulfamate", "Chromic Chloride",
+      "Stannic Chloride", "Bismuth Subnitrate", "Bismuth Subcarbonate", "Cerium Oxide", "Lanthanum Oxide",
+      "Neodymium Oxide", "Yttrium Oxide", "Titanium Tetrachloride", "Zirconium Dioxide", "Hafnium Oxide",
+      "Vanadium Pentoxide", "Ammonium Metavanadate", "Sodium Tungstate", "Phosphotungstic Acid", "Molybdic Acid",
+      "Cobalt Acetate", "Manganese Acetate", "Zinc Acetate", "Copper Acetate", "Lead Acetate",
+      "Nickel Acetate", "Calcium Acetate", "Magnesium Acetate", "Potassium Acetate", "Ammonium Acetate",
+      "Sodium Formate 98%", "Calcium Chloride Dihydrate", "Calcium Chloride Anhydrous", "Ferric Chloride Anhydrous", "Aluminium Chloride Anhydrous",
+      "Polyferric Sulphate", "Ferrous Sulphate Heptahydrate", "Ferrous Sulphate Monohydrate", "Copper Sulphate Pentahydrate", "Zinc Sulphate Heptahydrate",
+      "Zinc Sulphate Monohydrate", "Manganese Sulphate Monohydrate", "Magnesium Sulphate Heptahydrate", "Potassium Sulphate Soluble", "Monoammonium Phosphate Technical",
+      "Diammonium Phosphate Technical", "Urea Technical Grade", "Calcium Ammonium Nitrate", "Potassium Humate Flakes", "Fulvic Acid Powder",
+      "Seaweed Extract Powder", "Gibberellic Acid", "Naphthalene Acetic Acid (NAA)", "Indole-3-Butyric Acid (IBA)", "Paclobutrazol Technical",
+      "Imidacloprid Technical", "Thiamethoxam Technical", "Acetamiprid Technical", "Chlorpyrifos Technical", "Cypermethrin Technical",
+      "Mancozeb Technical", "Carbendazim Technical", "Sulphur WDG 80%", "Bentonite Granules", "Sodium Bentonite",
+      "Calcium Bentonite", "Attapulgite Clay", "Diatomaceous Earth", "Perlite Filter Aid", "Activated Carbon Powder",
+      "Activated Carbon Granular", "Ion Exchange Resin Cation", "Ion Exchange Resin Anion", "Hydrazine Hydrate 80%", "Carbohydrazide",
+      "Diethylhydroxylamine (DEHA)", "Sodium Erythorbate", "Potassium Sorbate", "Calcium Sorbate", "Natamycin",
+      "Nisin", "Carrageenan", "Pectin Food Grade", "Agar Agar Powder", "Locust Bean Gum",
+      "Gellan Gum", "Tara Gum", "Konjac Gum", "Modified Starch", "Pregelatinized Starch",
+      "Dextrose Monohydrate", "Dextrose Anhydrous", "Liquid Glucose", "Fructose Crystalline", "Xylitol",
+      "Mannitol", "Erythritol", "Sucralose", "Aspartame", "Acesulfame Potassium",
+      "Stevia Extract", "Vanillin Pure", "Ethyl Maltol", "Maltol", "Menthol Bold Crystals",
+      "Thymol Crystals", "Camphor Synthetic", "Eucalyptus Oil", "Pine Oil", "Turpentine Oil",
+      "Terpineol", "Dipentene", "D-Limonene", "Citronellol", "Geraniol",
+      "Linalool", "Eugenol", "Cinnamaldehyde", "Benzaldehyde", "Anisaldehyde",
+      "Acetophenone", "Methyl Anthranilate", "Indole Pure", "Musk Xylol", "Galaxolide"
+    ];
+
+    // 3. INTELLIGENT METADATA ENRICHER (Assigns Category, Physical Form & Industries to every product cleanly)
+    function enrichChemicalItem(rawName) {
+      const n = rawName.toLowerCase();
+
+      // Determine Physical Form
+      let form = "Powder";
+      if (/(acid|oil|alcohol|glycol|acetate|solvent|xylene|toluene|acetone|ketone|ether|formamide|sulfoxide|furan|liquid|lye|solution|emulsion|peroxide|hypochlorite|ammonia|ester|acrylate|cellosolve|defoamer|aniline|pyridine|morpholine|chlor|benzene|monomer|prepolymer|lauryl ether|betaine|dea|mea|tea|polysorbate|triacetin|lactate|limonene|terpineol|eugenol|aldehyde|phenone|turpentine|hydrazine|chlorpyrifos|cypermethrin)/.test(n) && !/(solid|powder|crystal|flake|granule|boric|citric|oxalic|stearic|benzoic|salicylic|ascorbic|folic|humic|alginic|kojic|succinic|fumaric|adipic|sebacic|tartaric|malic|fulvic|gibberellic|naphthalene acetic|butyric acid solid|edta acid|molybdic|phosphotungstic)/.test(n)) {
+        form = "Liquid";
+      } else if (/(flake|caustic soda|caustic potash|phthalic anhydride|humate|wax|borax)/.test(n)) {
+        form = "Flakes";
+      } else if (/(crystal|menthol|thymol|sulphate|nitrate|chloride|iodide|bromide|permanganate|dichromate|persulphate|oxalic|citric|hydroquinone|phenol|resorcinol|fructose|xylitol|mannitol|erythritol)/.test(n) && !/(oxide|carbonate|hydroxide|stearate|silicate|powder|granule|anhydrous)/.test(n)) {
+        form = "Crystals";
+      } else if (/(granule|prill|briquette|pellet|sorbate|zeolite|bentonite granules|activated carbon granular|resins|resin|wdg)/.test(n)) {
+        form = "Granules";
+      } else if (/(50%|80%|30%|solution|gluconic acid)/.test(n)) {
+        form = "Solution";
+      }
+
+      // Determine Primary Category
+      let category = "Inorganic Chemicals";
+      if (/(xylene|toluene|acetone|methanol|methyl alcohol|ethyl alcohol|isopropyl|butyl|acetate|ketone|ether|formamide|sulfoxide|furan|dichloromethane|chloroform|acetonitrile|cellosolve|glycol|turpentine|limonene|hexylene|diacetone|carbonate)/.test(n) && !/(sodium|potassium|calcium|magnesium|barium|lithium|zinc|copper|manganese|zirconium|strontium)/.test(n)) {
+        category = "Solvents & Esters";
+      } else if (/(clay|talc|dolomite|calcite|mica|feldspar|quartz|wollastonite|barytes|bentonite|kaolin|limestone|fluorspar|rock phosphate|silica|titanium dioxide|lithopone|carbon black|black carbon|graphite|wax|rosin|starch|gum|alginate|cellulose|soap noodles|iron oxide|ultramarine|prussian|chrome yellow|phthalocyanine)/.test(n)) {
+        category = "Raw Material";
+      } else if (/(poly|acrylamide|pac|poly aluminium|flocculant|ion exchange|hydrazine|carbohydrazide|defoamer|hypochlorite|chlorite|trichloroisocyanuric|dichloroisocyanurate|bleaching|activated carbon|zeolite|silicone)/.test(n)) {
+        category = "Water Treatment & Polymers";
+      } else if (/(ascorbic|folic|dextrose|sorbitol|sucralose|aspartame|acesulfame|stevia|vanillin|maltol|menthol|thymol|saccharin|benzoate|sorbate|propionate|erythorbate|citrate|lactate|glycine|amino acid|maltodextrin|carrageenan|pectin|agar|paraben|triclosan|lanoline|palmitate)/.test(n)) {
+        category = "Food & Pharma Grades";
+      } else if (/(glyphosate|humate|humic|fulvic|seaweed|gibberellic|naphthalene acetic|indole|paclobutrazol|imidacloprid|thiamethoxam|acetamiprid|chlorpyrifos|cypermethrin|mancozeb|carbendazim|sulphur|urea|monoammonium|diammonium|ferro|zirconium|bismuth|cerium|lanthanum|neodymium|yttrium|hafnium|vanadium|tungstate|molybdate)/.test(n)) {
+        category = "Agro & Minerals";
+      } else if (/(edta|benzotriazole|betaine|lauryl|sulfonate|sulphonic|ethoxylate|benzalkonium|cetrimonium|cocamide|glucoside|sarcosinate|behentrimonium|carbomer|phthalate|adipate|phosphate|paraffin wax chlorinated|prepolymer|resin|monomer|epichlorohydrin|bisphenol|anhydride)/.test(n)) {
+        category = "Specialty & Intermediates";
+      } else if (/(acid|amine|phenol|naphthol|aniline|pyridine|morpholine|piperazine|urea|thiourea|formaldehyde|paraformaldehyde|glycerin|stearate|oleate|benzoic|salicylic|acetic|formic|oxalic|succinic|fumaric|adipic|sebacic|tartaric|malic|butyric|capric|acetanilide|anthraquinone|hydroquinone|catechol|benzophenone|benzyl|nitrobenzene|valeronitrile|eugenol|linalool|geraniol|citronellol|camphor)/.test(n) && !/(hydrochloric|sulphuric|nitric|phosphoric|chromic|boric|hydrobromic|fluoroboric|phosphorus|sulphamic|molybdic|phosphotungstic)/.test(n)) {
+        category = "Organic Chemicals";
+      }
+
+      // Assign Relevant Target Industries (2 to 4 industries per chemical)
+      const industries = [];
+      if (/(titanium|oxide|resin|solvent|xylene|toluene|acetate|ketone|clay|talc|silica|lithopone|phthalic|maleic|acrylic|emulsion|defoamer|wax|stearate|pigment|ultramarine|yellow|blue|green|violet|cellosolve|glycol)/.test(n)) industries.push("Paints & Coatings");
+      if (/(pac|poly|alum|hypochlorite|chlorite|bisulphite|metabisulphite|caustic|soda ash|acid|ferric|ferrous|hydrazine|carbon|zeolite|edta|phosphate|benzalkonium|silicate|lime|permanganate)/.test(n)) industries.push("Water Treatment");
+      if (/(caustic|soda|peroxide|hydrosulphite|acetic|formic|oxalic|urea|thiourea|ethoxylate|silicone|defomer|starch|gum|alginate|sulphate|bicarbonate|ammonia|glycol)/.test(n)) industries.push("Textiles");
+      if (/(alcohol|acetone|acetonitrile|dmso|dmf|thf|dichloromethane|ethyl acetate|paraben|glycol|glycerin|ascorbic|folic|citric|salicylic|benzoate|edta|iodide|bromide|bismuth|lithium|cellulose|dextrose|mannitol|sorbitol)/.test(n)) industries.push("Pharmaceuticals");
+      if (/(glyphosate|humate|humic|fulvic|seaweed|gibberellic|urea|phosphate|sulphate|copper|zinc|manganese|boron|boric|borax|imidacloprid|thiamethoxam|mancozeb|carbendazim|sulphur|xylene|cyclohexanone|emulsifier)/.test(n)) industries.push("Agrochemicals");
+      if (/(zirconium|borax|boric|feldspar|quartz|kaolin|china clay|alumina|aluminium oxide|barium|strontium|cobalt|chromium|lithium|silicate|cryolite|fluorspar|tin|stannous|lead|zinc oxide)/.test(n)) industries.push("Ceramics & Glass");
+      if (/(chromic|nickel|copper|zinc|stannous|cyanide|hydrochloric|sulphuric|nitric|phosphoric|fluoroboric|gluconate|benzotriazole|thiourea|dichromate|permanganate|chloride|ammonium chloride)/.test(n)) industries.push("Metal Finishing");
+      if (/(labsa|sles|sls|lauryl|betaine|cocamide|soda ash|caustic|stpp|tripolyphosphate|silicate|percarbonate|perborate|edta|citric|benzalkonium|triclosan|soap|enzyme|brightener|sulphate)/.test(n)) industries.push("Detergents & Home Care");
+      if (/(citric|ascorbic|benzoate|sorbate|propionate|bicarbonate|phosphate|dextrose|sorbitol|xylitol|erythritol|sucralose|vanillin|maltol|menthol|gum|pectin|agar|carrageenan|starch|glycerin|lactic|acetic|phosphoric)/.test(n)) industries.push("Food Processing");
+      if (/(zinc oxide|stearic|stearate|carbon black|silica|kaolin|calcium carbonate|phthalate|adipate|paraffin|wax|resin|styrene|rubber|sulphur|thiourea|resorcinol|antioxidant|bht|tbhq)/.test(n)) industries.push("Rubber & Polymers");
+      if (/(lignosulfonate|naphthalene|gluconate|calcium chloride|calcium formate|silica|fumed|hpmc|methyl cellulose|polycarboxylate|pva|polyvinyl|acrylic|iron oxide|gypsum|lime|silicate|stearate|bentonite)/.test(n)) industries.push("Construction Chemicals");
+      if (/(glycerin|sorbitol|cetyl|lanoline|betaine|cocamide|glucoside|paraben|kojic|salicylic|menthol|thymol|eugenol|linalool|geraniol|citronellol|carbomer|polysorbate|palmitate|talc|zinc oxide|titanium)/.test(n)) industries.push("Personal Care");
+
+      // Guarantee at least 2 relevant industries
+      if (industries.length === 0) {
+        industries.push("Pharmaceuticals", "Paints & Coatings");
+      } else if (industries.length === 1) {
+        industries.push("Water Treatment");
+      }
+
+      return {
+        name: rawName,
+        category,
+        form,
+        industries: industries.slice(0, 4)
+      };
+    }
+
+    // Build deduplicated 645+ master catalogue
+    const seenNames = new Set();
+    const CHEMICAL_PRODUCTS = [];
+    RAW_PRODUCT_NAMES.forEach(item => {
+      const clean = item.trim();
+      const key = clean.toLowerCase();
+      if (!seenNames.has(key)) {
+        seenNames.add(key);
+        CHEMICAL_PRODUCTS.push(enrichChemicalItem(clean));
+      }
+    });
+
+    // 4. APPLICATION STATE
+    let state = {
+      search: "",
+      category: "ALL",
+      industry: "ALL",
+      form: "ALL",
+      sort: "AZ",
+      page: 1,
+      perPage: 15
+    };
+
+    // 5. DOM REFERENCES
+    const industriesGrid = document.getElementById("industries-grid");
+    const productsGrid = document.getElementById("products-grid");
+    const emptyState = document.getElementById("empty-state");
+    const resultsCount = document.getElementById("results-count");
+    const paginationBar = document.getElementById("pagination-bar");
+    const paginationInfo = document.getElementById("pagination-info");
+    const prevPageBtn = document.getElementById("prev-page-btn");
+    const nextPageBtn = document.getElementById("next-page-btn");
+
+    const searchInput = document.getElementById("search-input");
+    const categoryFilter = document.getElementById("category-filter");
+    const industryFilter = document.getElementById("industry-filter");
+    const formFilter = document.getElementById("form-filter");
+    const sortSelect = document.getElementById("sort-select");
+    const resetFiltersBtn = document.getElementById("reset-filters-btn");
+
+    // 6. RENDER 12 INDUSTRIES GRID
+    function renderIndustries() {
+      industriesGrid.innerHTML = INDUSTRIES_DATA.map((ind, idx) => `
+        <button
+          type="button"
+          onclick="selectIndustryAndScroll('${ind.name.replace(/'/g, "\\'")}')"
+          class="group text-left bg-white/95 hover:bg-royal-900 border border-alabaster-300 hover:border-champagne-400 rounded-2xl p-5 shadow-2xs hover:shadow-lg transition-all duration-200 flex flex-col justify-between"
+        >
+          <div>
+            <div class="flex items-center justify-between mb-3">
+              <span class="text-[11px] font-bold uppercase tracking-wider px-2.5 py-1 rounded-lg bg-alabaster-200 text-royal-900 group-hover:bg-champagne-500/20 group-hover:text-champagne-300 transition">
+                ${ind.tag}
+              </span>
+              <span class="text-xs font-mono text-ink-500 group-hover:text-champagne-300">${String(idx + 1).padStart(2, '0')}</span>
+            </div>
+            <h3 class="font-display font-bold text-ink-900 group-hover:text-white text-base sm:text-lg transition">
+              ${ind.name}
+            </h3>
+            <p class="text-xs text-ink-600 group-hover:text-alabaster-200 mt-1.5 leading-relaxed transition">
+              ${ind.desc}
+            </p>
+          </div>
+          <div class="mt-4 pt-3 border-t border-alabaster-200 group-hover:border-white/10 flex items-center justify-between text-xs font-bold text-royal-900 group-hover:text-champagne-300">
+            <span>Filter Catalogue</span>
+            <svg class="w-4 h-4 transform group-hover:translate-x-1 transition" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>
+          </div>
+        </button>
+      `).join("");
+    }
+
+    window.selectIndustryAndScroll = function(industryName) {
+      state.industry = industryName;
+      state.page = 1;
+      industryFilter.value = industryName;
+      renderProducts();
+      document.getElementById("products").scrollIntoView({ behavior: "smooth" });
+      showToast("Industry Filter Applied", `Showing chemical grades for ${industryName}`);
+    };
+
+    window.quickCategoryFilter = function(cat) {
+      state.category = cat;
+      state.page = 1;
+      categoryFilter.value = cat;
+      document.querySelectorAll(".quick-cat-pill").forEach(btn => {
+        const isMatch = (cat === "ALL" && btn.textContent.trim() === "All") ||
+                        (cat.startsWith(btn.textContent.trim()));
+        btn.className = isMatch
+          ? "quick-cat-pill px-2.5 py-1 rounded-lg text-[11px] font-semibold bg-royal-900 text-white transition"
+          : "quick-cat-pill px-2.5 py-1 rounded-lg text-[11px] font-semibold bg-alabaster-200 text-ink-700 hover:bg-alabaster-300 transition";
+      });
+      renderProducts();
+    };
+
+    // 7. FILTER, SORT & RENDER PRODUCTS
+    function getFilteredProducts() {
+      const q = state.search.trim().toLowerCase();
+
+      let filtered = CHEMICAL_PRODUCTS.filter(item => {
+        const matchesSearch =
+          !q ||
+          item.name.toLowerCase().includes(q) ||
+          item.category.toLowerCase().includes(q) ||
+          item.form.toLowerCase().includes(q) ||
+          item.industries.some(ind => ind.toLowerCase().includes(q));
+
+        const matchesCategory = state.category === "ALL" || item.category === state.category;
+        const matchesIndustry = state.industry === "ALL" || item.industries.includes(state.industry);
+        const matchesForm = state.form === "ALL" || item.form === state.form;
+
+        return matchesSearch && matchesCategory && matchesIndustry && matchesForm;
+      });
+
+      filtered.sort((a, b) => {
+        if (state.sort === "AZ") return a.name.localeCompare(b.name);
+        if (state.sort === "ZA") return b.name.localeCompare(a.name);
+        if (state.sort === "CAT") return a.category.localeCompare(b.category) || a.name.localeCompare(b.name);
+        return 0;
+      });
+
+      return filtered;
+    }
+
+    function getFormBadgeStyle(form) {
+      switch (form) {
+        case "Liquid": return "bg-sky-50/90 text-royal-800 border-sky-200/80";
+        case "Powder": return "bg-alabaster-200/90 text-ink-900 border-champagne-400/40";
+        case "Flakes": return "bg-emerald-50/80 text-emerald-900 border-emerald-200/80";
+        case "Granules": return "bg-indigo-50/80 text-royal-900 border-indigo-200/80";
+        case "Crystals": return "bg-amber-50/80 text-amber-900 border-amber-200/80";
+        case "Solution": return "bg-teal-50/80 text-teal-900 border-teal-200/80";
+        default: return "bg-alabaster-200 text-ink-700 border-alabaster-300";
+      }
+    }
+
+    function renderProducts() {
+      const filtered = getFilteredProducts();
+      const total = filtered.length;
+      const totalPages = Math.max(1, Math.ceil(total / state.perPage));
+      if (state.page > totalPages) state.page = totalPages;
+
+      const startIdx = (state.page - 1) * state.perPage;
+      const paginated = filtered.slice(startIdx, startIdx + state.perPage);
+
+      resultsCount.textContent = `Showing ${total} matching product${total === 1 ? "" : "s"} (out of ${CHEMICAL_PRODUCTS.length} indexed)`;
+
+      if (total === 0) {
+        productsGrid.innerHTML = "";
+        emptyState.classList.remove("hidden");
+        paginationBar.classList.add("hidden");
+        return;
+      }
+
+      emptyState.classList.add("hidden");
+      paginationBar.classList.remove("hidden");
+
+      productsGrid.innerHTML = paginated.map(prod => `
+        <div class="bg-white/95 rounded-2xl border border-alabaster-300 hover:border-champagne-500 p-5 shadow-2xs hover:shadow-md transition-all duration-200 flex flex-col justify-between">
+          <div>
+            <!-- Top Row: Category & Form -->
+            <div class="flex items-center justify-between gap-2 mb-3">
+              <span class="text-[11px] font-bold uppercase tracking-wider text-royal-900 bg-alabaster-200 px-2.5 py-1 rounded-lg">
+                ${prod.category}
+              </span>
+              <span class="text-[11px] font-semibold px-2.5 py-0.5 rounded-full border ${getFormBadgeStyle(prod.form)}">
+                Form: ${prod.form}
+              </span>
+            </div>
+
+            <!-- Product Name -->
+            <h3 class="font-display font-bold text-ink-900 text-base sm:text-[17px] leading-snug">
+              ${prod.name}
+            </h3>
+
+            <!-- Industries Tags -->
+            <div class="mt-4">
+              <p class="text-[10px] font-bold uppercase tracking-wider text-ink-500 mb-1.5">Target Industries</p>
+              <div class="flex flex-wrap gap-1.5">
+                ${prod.industries.map(ind => `
+                  <span class="text-[11px] font-medium px-2 py-0.5 rounded-md bg-alabaster-100 border border-alabaster-300/70 text-ink-700">
+                    ${ind}
+                  </span>
+                `).join("")}
+              </div>
+            </div>
+          </div>
+
+          <!-- Footer CTA -->
+          <div class="mt-5 pt-3.5 border-t border-alabaster-200 flex items-center justify-between gap-2">
+            <span class="text-[11px] text-ink-600 font-semibold flex items-center gap-1.5">
+              <span class="w-1.5 h-1.5 rounded-full bg-champagne-600"></span>
+              COA / MSDS Ready
+            </span>
+            <button
+              type="button"
+              onclick="prefillQuote('${prod.name.replace(/'/g, "\\'")}')"
+              class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-royal-sapphire hover:opacity-95 text-alabaster-50 text-xs font-semibold transition shadow-2xs"
+            >
+              <span>Request Quote</span>
+              <svg class="w-3.5 h-3.5 text-champagne-300" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
+            </button>
+          </div>
+        </div>
+      `).join("");
+
+      paginationInfo.textContent = `Page ${state.page} of ${totalPages} • Displaying ${startIdx + 1}–${Math.min(startIdx + state.perPage, total)} of ${total} products`;
+      prevPageBtn.disabled = state.page <= 1;
+      nextPageBtn.disabled = state.page >= totalPages;
+    }
+
+    // Prefill Contact Form from Product Card
+    window.prefillQuote = function(productName) {
+      const prodInput = document.getElementById("f-product");
+      const msgInput = document.getElementById("f-message");
+      prodInput.value = productName;
+      if (!msgInput.value.trim()) {
+        msgInput.value = `Please share best landed quotation along with COA & MSDS for ${productName}.`;
+      }
+      document.getElementById("contact").scrollIntoView({ behavior: "smooth" });
+      setTimeout(() => document.getElementById("f-qty").focus(), 600);
+      showToast("Product Added to Enquiry", `${productName} pre-filled in quote form.`);
+    };
+
+    window.resetAllFilters = function() {
+      state = { search: "", category: "ALL", industry: "ALL", form: "ALL", sort: "AZ", page: 1, perPage: 15 };
+      searchInput.value = "";
+      categoryFilter.value = "ALL";
+      industryFilter.value = "ALL";
+      formFilter.value = "ALL";
+      sortSelect.value = "AZ";
+      quickCategoryFilter("ALL");
+    };
+
+    // Event Listeners for Filters & Pagination
+    searchInput.addEventListener("input", e => { state.search = e.target.value; state.page = 1; renderProducts(); });
+    categoryFilter.addEventListener("change", e => { state.category = e.target.value; state.page = 1; renderProducts(); });
+    industryFilter.addEventListener("change", e => { state.industry = e.target.value; state.page = 1; renderProducts(); });
+    formFilter.addEventListener("change", e => { state.form = e.target.value; state.page = 1; renderProducts(); });
+    sortSelect.addEventListener("change", e => { state.sort = e.target.value; state.page = 1; renderProducts(); });
+    resetFiltersBtn.addEventListener("click", resetAllFilters);
+
+    prevPageBtn.addEventListener("click", () => {
+      if (state.page > 1) {
+        state.page--;
+        renderProducts();
+        document.getElementById("products").scrollIntoView({ behavior: "smooth" });
+      }
+    });
+
+    nextPageBtn.addEventListener("click", () => {
+      const totalPages = Math.ceil(getFilteredProducts().length / state.perPage);
+      if (state.page < totalPages) {
+        state.page++;
+        renderProducts();
+        document.getElementById("products").scrollIntoView({ behavior: "smooth" });
+      }
+    });
+
+    // 8. CONTACT FORM: MAILTO, GMAIL WEB COMPOSE & CLIPBOARD COPY
+    function buildEnquiryPayload() {
+      const name = document.getElementById("f-name").value.trim();
+      const company = document.getElementById("f-company").value.trim();
+      const email = document.getElementById("f-email").value.trim();
+      const phone = document.getElementById("f-phone").value.trim();
+      const product = document.getElementById("f-product").value.trim();
+      const qty = document.getElementById("f-qty").value.trim();
+      const packing = document.getElementById("f-packing").value;
+      const location = document.getElementById("f-location").value.trim();
+      const message = document.getElementById("f-message").value.trim();
+
+      const subject = `Chemical Enquiry: ${product || "Bulk Requirement"} — ${company || name || "PAT CHEMICAL Website"}`;
+      const body = [
+        "Dear PAT CHEMICAL Team,",
+        "",
+        "Please find our chemical sourcing enquiry details below:",
+        "--------------------------------------------------",
+        `Name: ${name || "N/A"}`,
+        `Company: ${company || "N/A"}`,
+        `Email: ${email || "N/A"}`,
+        `Phone: ${phone || "N/A"}`,
+        `Product Required: ${product || "N/A"}`,
+        `Quantity (MT / Kg): ${qty || "To be discussed"}`,
+        `Packing Preferred: ${packing || "Standard"}`,
+        `Delivery Location: ${location || "N/A"}`,
+        "--------------------------------------------------",
+        `Additional Notes / Grade:`,
+        `${message || "Please share best landed quote along with COA & MSDS."}`,
+        "",
+        "Regards,",
+        `${name || ""}${company ? " | " + company : ""}`
+      ].join("\n");
+
+      return { name, email, product, subject, body };
+    }
+
+    function validateRequiredFields() {
+      const { name, email, product } = buildEnquiryPayload();
+      const errEl = document.getElementById("form-error");
+      if (!name || !email || !product) {
+        errEl.classList.remove("hidden");
+        return false;
+      }
+      errEl.classList.add("hidden");
+      return true;
+    }
+
+    document.getElementById("enquiry-form").addEventListener("submit", function(e) {
+      e.preventDefault();
+      if (!validateRequiredFields()) return;
+      const { subject, body } = buildEnquiryPayload();
+      const mailtoUrl = `mailto:patchemical01@gmail.com?cc=info@patchemical.in&subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+      window.location.href = mailtoUrl;
+      showToast("Opening Email Client", "Prepared for patchemical01@gmail.com & info@patchemical.in");
+    });
+
+    document.getElementById("btn-open-gmail").addEventListener("click", function() {
+      if (!validateRequiredFields()) return;
+      const { subject, body } = buildEnquiryPayload();
+      const gmailUrl = `https://mail.google.com/mail/?view=cm&fs=1&to=patchemical01@gmail.com&cc=info@patchemical.in&su=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+      window.open(gmailUrl, "_blank", "noopener,noreferrer");
+      showToast("Opened in Gmail", "Ready-to-send enquiry drafted in Gmail.");
+    });
+
+    document.getElementById("btn-copy-enquiry").addEventListener("click", function() {
+      const { subject, body } = buildEnquiryPayload();
+      const fullText = `To: patchemical01@gmail.com, info@patchemical.in\nSubject: ${subject}\n\n${body}`;
+
+      const tempArea = document.createElement("textarea");
+      tempArea.value = fullText;
+      tempArea.style.position = "fixed";
+      tempArea.style.left = "-9999px";
+      document.body.appendChild(tempArea);
+      tempArea.select();
+      try {
+        document.execCommand("copy");
+        showToast("Enquiry Copied to Clipboard", "Paste directly into WhatsApp or any email client.");
+      } catch (err) {
+        showToast("Copy Ready", "Please select and copy your form details.");
+      }
+      document.body.removeChild(tempArea);
+    });
+
+    // 9. TOAST & MOBILE MENU HELPERS
+    let toastTimer;
+    function showToast(title, desc) {
+      const toast = document.getElementById("toast");
+      document.getElementById("toast-title").textContent = title;
+      document.getElementById("toast-desc").textContent = desc;
+      toast.classList.remove("translate-y-24", "opacity-0");
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => {
+        toast.classList.add("translate-y-24", "opacity-0");
+      }, 3800);
+    }
+
+    const mobileMenuBtn = document.getElementById("mobile-menu-btn");
+    const mobileMenu = document.getElementById("mobile-menu");
+    mobileMenuBtn.addEventListener("click", () => {
+      mobileMenu.classList.toggle("hidden");
+    });
+    document.querySelectorAll(".mobile-nav-link").forEach(link => {
+      link.addEventListener("click", () => mobileMenu.classList.add("hidden"));
+    });
+
+    // Initialize Page
+    document.getElementById("year").textContent = new Date().getFullYear();
+    renderIndustries();
+    renderProducts();
+  </script>
+</body>
+</html>
